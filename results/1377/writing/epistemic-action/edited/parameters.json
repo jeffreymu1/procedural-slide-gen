@@ -1,0 +1,169 @@
+{
+  "pages": [
+    {
+      "slide": "explanation",
+      "args": {
+        "figure": {
+          "visual": "picture",
+          "args": {
+            "file": "wall-check.png",
+            "crop": [
+              0,
+              0,
+              0.638,
+              1
+            ],
+            "width": 1050,
+            "height": 845
+          }
+        },
+        "heading": "A long drop",
+        "account": "In Tetris, you can slide the falling bar sideways. The drop key sends it straight down. On the left board, would it fill the gap in the bottom row?",
+        "consequence": "Kirsh and Maglio saw players move the bar to the wall and back. They suggested this helped players check their aim.",
+        "credit": "Kirsh & Maglio (1994), Fig. 14"
+      }
+    },
+    {
+      "slide": "pair",
+      "args": {
+        "title": "How many taps left from the wall?",
+        "first": {
+          "visual": "picture",
+          "args": {
+            "file": "wall-check.png",
+            "crop": [
+              0.358,
+              0,
+              0.633,
+              1
+            ],
+            "width": 860,
+            "height": 600
+          }
+        },
+        "second": {
+          "visual": "sequence",
+          "args": {
+            "tokens": [
+              "■",
+              "■",
+              "■",
+              "■",
+              "■",
+              "■",
+              "□",
+              "■",
+              "■",
+              "■"
+            ],
+            "chunks": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "names": [
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "0"
+            ],
+            "focus": [
+              9
+            ],
+            "width": 860,
+            "height": 600
+          }
+        },
+        "first_condition": "The bar is against the wall",
+        "second_condition": "Trace the bottom row",
+        "first_note": "The wall puts the bar in column 10 from the left. Each tap of the left key moves it one column.",
+        "second_note": "Your finger stands for the bar. Start on the red square and tap left one square at a time to the gap.",
+        "credit": "Kirsh & Maglio (1994), Fig. 14"
+      }
+    },
+    {
+      "slide": "pair",
+      "args": {
+        "title": "Epistemic action",
+        "first": {
+          "visual": "picture",
+          "args": {
+            "file": "wall-check.png",
+            "crop": [
+              0.722,
+              0,
+              1,
+              1
+            ],
+            "width": 860,
+            "height": 600
+          }
+        },
+        "second": {
+          "visual": "sequence",
+          "args": {
+            "tokens": [
+              "■",
+              "■",
+              "■",
+              "■",
+              "■",
+              "■",
+              "□",
+              "■",
+              "■",
+              "■"
+            ],
+            "chunks": [
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1,
+              1
+            ],
+            "names": [
+              "",
+              "",
+              "",
+              "",
+              "",
+              "",
+              "3",
+              "2",
+              "1",
+              "0"
+            ],
+            "focus": [
+              6
+            ],
+            "width": 860,
+            "height": 600
+          }
+        },
+        "first_condition": "The bar is back over the gap",
+        "second_condition": "Counting from the wall",
+        "first_note": "Three taps put the bar over column 7. Dropping it serves the pragmatic goal of filling the gap.",
+        "second_note": "An epistemic action aims to simplify a mental task. The wall lets you check alignment by counting.",
+        "credit": "Kirsh & Maglio (1994), Fig. 14"
+      }
+    }
+  ]
+}

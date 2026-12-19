@@ -1,0 +1,142 @@
+{
+  "pages": [
+    {
+      "slide": "reading",
+      "args": {
+        "title": "The urban–rural digital divide",
+        "context": "ITU estimates that fewer than half of rural residents worldwide used the Internet in 2024. Of the 2.6 billion people offline, 1.8 billion lived in rural areas.",
+        "interpretation": "The global gap was 35 percentage points. Comparing urban and rural residents within each country income group shows how much that gap varied.",
+        "figure": {
+          "visual": "cross_tab",
+          "args": {
+            "rows": [
+              "Urban residents",
+              "Rural residents"
+            ],
+            "columns": [
+              "Online",
+              "Offline"
+            ],
+            "observations": [
+              [
+                83,
+                17
+              ],
+              [
+                48,
+                52
+              ]
+            ],
+            "unit": "%"
+          }
+        },
+        "credit": "ITU, Facts and Figures 2024, p. 7"
+      }
+    },
+    {
+      "slide": "paired_evidence",
+      "args": {
+        "question": "Internet use by country income group",
+        "first_condition": "Urban residents",
+        "second_condition": "Rural residents",
+        "first": {
+          "visual": "estimates",
+          "args": {
+            "groups": [
+              "Low income",
+              "Lower middle income",
+              "Upper middle income",
+              "High income"
+            ],
+            "values": [
+              46,
+              73,
+              88,
+              95
+            ],
+            "measure": "Share using the Internet, 2024",
+            "unit": "%",
+            "limits": [
+              0,
+              100
+            ],
+            "width": 560,
+            "height": 430
+          }
+        },
+        "second": {
+          "visual": "estimates",
+          "args": {
+            "groups": [
+              "Low income",
+              "Lower middle income",
+              "Upper middle income",
+              "High income"
+            ],
+            "values": [
+              16,
+              43,
+              69,
+              88
+            ],
+            "measure": "Share using the Internet, 2024",
+            "unit": "%",
+            "limits": [
+              0,
+              100
+            ],
+            "width": 560,
+            "height": 430
+          }
+        },
+        "explanation": "Internet use was higher in high-income countries than in low-income countries. The difference was 72 percentage points among rural residents and 49 points among urban residents.",
+        "credit": "ITU, Facts and Figures 2024, p. 7"
+      }
+    },
+    {
+      "slide": "finding",
+      "args": {
+        "result": "The global gap exceeded the gap in every income group",
+        "interpretation": "The gap was 30 percentage points in each of the two lowest income groups and 7 points in high-income countries.",
+        "qualification": "The mix of income groups differs between the world’s urban and rural populations. That difference can widen the global gap beyond any single group’s gap.",
+        "figure": {
+          "visual": "estimates",
+          "args": {
+            "groups": [
+              "World",
+              "Low income",
+              "Lower middle income",
+              "Upper middle income",
+              "High income"
+            ],
+            "values": [
+              83,
+              46,
+              73,
+              88,
+              95
+            ],
+            "reference": [
+              48,
+              16,
+              43,
+              69,
+              88
+            ],
+            "mode": "difference",
+            "measure": "Urban minus rural Internet use, 2024 (percentage points)",
+            "unit": "%",
+            "focus": "World",
+            "limits": [
+              0,
+              40
+            ],
+            "width": 650,
+            "height": 510
+          }
+        },
+        "credit": "ITU, Facts and Figures 2024, p. 7"
+      }
+    }
+  ]
+}

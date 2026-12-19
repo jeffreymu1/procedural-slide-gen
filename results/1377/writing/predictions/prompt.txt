@@ -1,0 +1,1 @@
+Create 3 slides explaining how eliciting predictions before revealing a visualization affects people's ability to remember the underlying data. Illustrate the interaction and the experimental findings from the paper Explaining the Gap: Visualizing One’s Predictions Improves Recall and Comprehension of Data.

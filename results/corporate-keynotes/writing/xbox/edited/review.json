@@ -1,0 +1,48 @@
+{
+  "fingerprint": "035ff136c383856d6c0b47e15f8d2c828d0a20ffc447da051c2572bc58350ca1",
+  "original_assessment": "The original moves logically from difficulty gripping a controller to switch choice, a foot press, steering and launch details. The rear view pinpoints A and the Copilot diagram explains the two inputs. The switch cable leaves the frame, and the steering diagram and text-only close lose sight of the physical switch.",
+  "pages": [
+    {
+      "page": 1,
+      "satisfied": true,
+      "evidence": "The angled product shot becomes a close overhead view of the same tabletop controller used on the next two pages. The two pads and D-pad establish the starting layout.",
+      "original_clear": true,
+      "edited_clear": true,
+      "clarity": "Both openings explain why playing without a grip matters. The edit identifies the two black pads with legible A and B callouts."
+    },
+    {
+      "page": 2,
+      "satisfied": true,
+      "evidence": "The view pulls back from that controller to reveal plugs at the rear and two switch sizes beyond its edge. The original introduced the photograph without that close view first.",
+      "original_clear": true,
+      "edited_clear": true,
+      "clarity": "The original identifies switches by color and size. The edit points to each switch and explains the tradeoff between a larger target and limited space."
+    },
+    {
+      "page": 3,
+      "satisfied": true,
+      "evidence": "The view moves in on the same row of plugs, replacing the isolated empty jack. Beside it, the large green switch appears under a shoe. The separate illustration shows an example, since the cable cannot be traced through the photo.",
+      "original_clear": true,
+      "edited_clear": true,
+      "clarity": "The original shows the printed A more clearly. In the edit the large callout locates the correct plug despite the faint marking, and the caption explains what a tap does."
+    },
+    {
+      "page": 4,
+      "satisfied": true,
+      "evidence": "The foot and switch stay in exactly the same position while the left view widens to show the Adaptive Controller beside a thumbstick under the player’s hand. This makes the retained foot action visible as steering is added.",
+      "original_clear": true,
+      "edited_clear": true,
+      "clarity": "The original diagram explains which controls work together. The edit labels both devices in the photo and explains how Copilot combines hand steering and foot presses in the example."
+    },
+    {
+      "page": 5,
+      "satisfied": true,
+      "evidence": "The text-only close becomes a wider view of both preceding panels. The same hand controls and floor switch remain visible as the player and the placement of the switch beside a wheel come into view.",
+      "original_clear": true,
+      "edited_clear": true,
+      "clarity": "Both closes clearly state the price, availability and platforms. The edit puts the separate-purchase caveat beside the illustrated accessory."
+    }
+  ],
+  "sequence_satisfied": true,
+  "rationale": "The first three views follow one controller from its pads to its rear connections. The floor switch then stays fixed as hand steering appears, and the close keeps both controls in view. The photo and illustration show a plausible example, though they never show one continuous cable."
+}

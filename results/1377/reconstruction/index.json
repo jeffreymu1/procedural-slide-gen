@@ -1,0 +1,376 @@
+[
+  {
+    "id": "01",
+    "name": "2026-fall/01_Introduction.pdf",
+    "pages": 29,
+    "size": [
+      1920,
+      1080
+    ],
+    "sha256": "fed52b8b74e2af653c2be7b6cfe3eea1a734681bf5cf4504b23afde5ec5cf543",
+    "output": "01-2026-fall-01-Introduction.pptx"
+  },
+  {
+    "id": "02",
+    "name": "2026-fall/02_Mnemonics_I.pdf",
+    "pages": 41,
+    "size": [
+      1920,
+      1080
+    ],
+    "sha256": "5e8c365750df447a4b483a7a5485c6f32999344f908781717f68d5131d5c3b4b",
+    "output": "02-2026-fall-02-Mnemonics-I.pptx"
+  },
+  {
+    "id": "03",
+    "name": "2026-fall/03_Mnemonics_II.pdf",
+    "pages": 31,
+    "size": [
+      1920,
+      1080
+    ],
+    "sha256": "f817cbf88b918faec512998a079223fe6a79add71f336622884922211490915f",
+    "output": "03-2026-fall-03-Mnemonics-II.pptx"
+  },
+  {
+    "id": "04",
+    "name": "2026-fall/04_Reading_I.pdf",
+    "pages": 24,
+    "size": [
+      1920,
+      1080
+    ],
+    "sha256": "8538090e59c280c0c85f547ebb725e1546f113c997e088a83a8328c96a9e8a3e",
+    "output": "04-2026-fall-04-Reading-I.pptx"
+  },
+  {
+    "id": "05",
+    "name": "2026-fall/05_Reading_II.pdf",
+    "pages": 36,
+    "size": [
+      1920,
+      1080
+    ],
+    "sha256": "e110cc00dd29d6ed6fe800220e1f6f69a86f80d6cfea4587eef2c8263dbd0f44",
+    "output": "05-2026-fall-05-Reading-II.pptx"
+  },
+  {
+    "id": "06",
+    "name": "2026-fall/06_Hypertext_I.pdf",
+    "pages": 31,
+    "size": [
+      1920,
+      1080
+    ],
+    "sha256": "7a9ad600fd2596d6e229cfb11848cc9afd62054bd08a7c5e49752ae7aa49187e",
+    "output": "06-2026-fall-06-Hypertext-I.pptx"
+  },
+  {
+    "id": "07",
+    "name": "2026-fall/07_Hypertext_II.pdf",
+    "pages": 24,
+    "size": [
+      1920,
+      1080
+    ],
+    "sha256": "d7dd51406748a45a7d339e89550dc4adf6d0ea2da7af99df151d71ecd2dd8736",
+    "output": "07-2026-fall-07-Hypertext-II.pptx"
+  },
+  {
+    "id": "08",
+    "name": "2026-fall/08_Hypertext_III.pdf",
+    "pages": 15,
+    "size": [
+      1920,
+      1080
+    ],
+    "sha256": "33d0552cc1634eb4a7659e1b2e72900cef40c42e2900962c12af56c05f687d3e",
+    "output": "08-2026-fall-08-Hypertext-III.pptx"
+  },
+  {
+    "id": "09",
+    "name": "2026-fall/09_Visualization_I.pdf",
+    "pages": 44,
+    "size": [
+      1920,
+      1080
+    ],
+    "sha256": "8efe54f49bdc97d285a78c8161dd51b3bc9e462136924bebf82a46171d353b55",
+    "output": "09-2026-fall-09-Visualization-I.pptx"
+  },
+  {
+    "id": "10",
+    "name": "2026-fall/10_Visualization_II.pdf",
+    "pages": 42,
+    "size": [
+      1920,
+      1080
+    ],
+    "sha256": "d25ef50e11b6786482ca40fdb1d676c2ed86f5e8cd3ba120c621b09ce0120029",
+    "output": "10-2026-fall-10-Visualization-II.pptx"
+  },
+  {
+    "id": "11",
+    "name": "2026-fall/11_Visualization_III.pdf",
+    "pages": 38,
+    "size": [
+      1920,
+      1080
+    ],
+    "sha256": "6347778065a7a190760bfcf458b30dd2722be547a2842fef008b7b7af6725d10",
+    "output": "11-2026-fall-11-Visualization-III.pptx"
+  },
+  {
+    "id": "12",
+    "name": "2026-fall/12_Multimedia_I.pdf",
+    "pages": 44,
+    "size": [
+      1920,
+      1080
+    ],
+    "sha256": "e4b12d894d07ea5c5638e350e856ca0e948af2c05c8384ea9876bf5e57acf763",
+    "output": "12-2026-fall-12-Multimedia-I.pptx"
+  },
+  {
+    "id": "13",
+    "name": "2026-fall/13_Multimedia_II.pdf",
+    "pages": 32,
+    "size": [
+      1920,
+      1080
+    ],
+    "sha256": "22a285c3e7abb3e40d9f657c5045d4a694be352f91e29392a80b454778e66e18",
+    "output": "13-2026-fall-13-Multimedia-II.pptx"
+  },
+  {
+    "id": "14",
+    "name": "2026-fall/14_Learning_I.pdf",
+    "pages": 37,
+    "size": [
+      1920,
+      1080
+    ],
+    "sha256": "77abc7e647c62f3b56b39c900e742fccbe135133a4c74ff32de87f2470ff4b46",
+    "output": "14-2026-fall-14-Learning-I.pptx"
+  },
+  {
+    "id": "15",
+    "name": "2026-fall/15_Learning_II.pdf",
+    "pages": 30,
+    "size": [
+      1920,
+      1080
+    ],
+    "sha256": "0bcae47730b743bce6d87b659a4e95f584523bf200f7a483bcb7fc8daa7615d9",
+    "output": "15-2026-fall-15-Learning-II.pptx"
+  },
+  {
+    "id": "16",
+    "name": "2026-spring/01_Introduction.pdf",
+    "pages": 25,
+    "size": [
+      1024,
+      768
+    ],
+    "sha256": "f85d8834a83aa1032f8389d9b3780db5d46f6f9db7185bc1aab79184a7852e25",
+    "output": "16-2026-spring-01-Introduction.pptx"
+  },
+  {
+    "id": "17",
+    "name": "2026-spring/02_Mnemonics_I.pdf",
+    "pages": 42,
+    "size": [
+      1920,
+      1080
+    ],
+    "sha256": "175a46261cc1e0e5042e4c19c59f4d898ee4f7c438f2a276b4784f1163938111",
+    "output": "17-2026-spring-02-Mnemonics-I.pptx"
+  },
+  {
+    "id": "18",
+    "name": "2026-spring/03_Mnemonics_II.pdf",
+    "pages": 33,
+    "size": [
+      1920,
+      1080
+    ],
+    "sha256": "c8a005bee53c2721ce36a15c58f5ab0224b0e214867fc8d60255f446b37cd833",
+    "output": "18-2026-spring-03-Mnemonics-II.pptx"
+  },
+  {
+    "id": "19",
+    "name": "2026-spring/04_Reading_I.pdf",
+    "pages": 29,
+    "size": [
+      1920,
+      1080
+    ],
+    "sha256": "a71e162ed56546fce5edad1ee0da35b9948f61750625ee24b7553b8f58e3cb96",
+    "output": "19-2026-spring-04-Reading-I.pptx"
+  },
+  {
+    "id": "20",
+    "name": "2026-spring/05_Reading_II.pdf",
+    "pages": 35,
+    "size": [
+      1920,
+      1080
+    ],
+    "sha256": "c19db35fbde542173d83e17b2f409809b0eb55bd7fef79e574b8e7719479207d",
+    "output": "20-2026-spring-05-Reading-II.pptx"
+  },
+  {
+    "id": "21",
+    "name": "2026-spring/06_Hypertext_I.pdf",
+    "pages": 30,
+    "size": [
+      1920,
+      1080
+    ],
+    "sha256": "e01ce2f27eb45f5385e41747f35702f2a07a0ee5f1266ee89314ede9908e43da",
+    "output": "21-2026-spring-06-Hypertext-I.pptx"
+  },
+  {
+    "id": "22",
+    "name": "2026-spring/07_Hypertext_II.pdf",
+    "pages": 17,
+    "size": [
+      1920,
+      1080
+    ],
+    "sha256": "4557412c90527e4c1dece661d161d6ae9d40aa4526a7ee5a3b14ce43541c44ca",
+    "output": "22-2026-spring-07-Hypertext-II.pptx"
+  },
+  {
+    "id": "23",
+    "name": "2026-spring/08_Visualization_I.pdf",
+    "pages": 45,
+    "size": [
+      1920,
+      1080
+    ],
+    "sha256": "9e006ab1c320fe793c4c939e6cf7a09429e496b36e58cb3fccf07c73e4360826",
+    "output": "23-2026-spring-08-Visualization-I.pptx"
+  },
+  {
+    "id": "24",
+    "name": "2026-spring/09_Visualization_II.pdf",
+    "pages": 41,
+    "size": [
+      1920,
+      1080
+    ],
+    "sha256": "9d670f9c3a0cbf7c596027aadb2087c1515ca0f89ffed50fcd5c54c2efd27335",
+    "output": "24-2026-spring-09-Visualization-II.pptx"
+  },
+  {
+    "id": "25",
+    "name": "2026-spring/10_Visualization_III.pdf",
+    "pages": 33,
+    "size": [
+      1920,
+      1080
+    ],
+    "sha256": "2ad355f08849c498732025b7a75cdc868a54baa368a98b116697d35c7b0f54ff",
+    "output": "25-2026-spring-10-Visualization-III.pptx"
+  },
+  {
+    "id": "26",
+    "name": "2026-spring/11_Multimedia_I.pdf",
+    "pages": 44,
+    "size": [
+      1920,
+      1080
+    ],
+    "sha256": "936823bd273fb19974193ccf4a9fec7d1e23cdf0c3288101b337a5106ff2f03d",
+    "output": "26-2026-spring-11-Multimedia-I.pptx"
+  },
+  {
+    "id": "27",
+    "name": "2026-spring/12_Multimedia_II.pdf",
+    "pages": 33,
+    "size": [
+      1920,
+      1080
+    ],
+    "sha256": "0544676976b8c8634a69d46a42fcec40cc7d41732e477a4f57013a38e9f81a03",
+    "output": "27-2026-spring-12-Multimedia-II.pptx"
+  },
+  {
+    "id": "28",
+    "name": "2026-spring/13_Learning_I.pdf",
+    "pages": 27,
+    "size": [
+      1920,
+      1080
+    ],
+    "sha256": "4b6ad4d671229738b35d70063e6c1eb2f049130642e1bf3de842e804672c2ebc",
+    "output": "28-2026-spring-13-Learning-I.pptx"
+  },
+  {
+    "id": "29",
+    "name": "2026-spring/14_Notation_I.pdf",
+    "pages": 26,
+    "size": [
+      1920,
+      1080
+    ],
+    "sha256": "08f0dccb5058ea71df5d98a91ef459e79ce9a0c4b5e6f7724356d58a9d3f4d2a",
+    "output": "29-2026-spring-14-Notation-I.pptx"
+  },
+  {
+    "id": "30",
+    "name": "2026-spring/16_Programming_I.pdf",
+    "pages": 24,
+    "size": [
+      1920,
+      1080
+    ],
+    "sha256": "6fde2590d391c07bc2729214b8fc6f96a089409a437eb8a5bee4e97ff0fd54ea",
+    "output": "30-2026-spring-16-Programming-I.pptx"
+  },
+  {
+    "id": "31",
+    "name": "2026-spring/17_Programming_II.pdf",
+    "pages": 32,
+    "size": [
+      1920,
+      1080
+    ],
+    "sha256": "5504e85ce2f9831a374e4baa7ef70fd9777ba32ae5cef8a68885d6d10b58a68d",
+    "output": "31-2026-spring-17-Programming-II.pptx"
+  },
+  {
+    "id": "32",
+    "name": "2026-spring/18_Programming_III.pdf",
+    "pages": 43,
+    "size": [
+      1920,
+      1080
+    ],
+    "sha256": "07e9ae8d6959f69bde47a8a776af15d8f55059e2d4a1d6405d9405b563a18e8d",
+    "output": "32-2026-spring-18-Programming-III.pptx"
+  },
+  {
+    "id": "33",
+    "name": "2026-spring/19_AI_I.pdf",
+    "pages": 32,
+    "size": [
+      1920,
+      1080
+    ],
+    "sha256": "866b8fad08cdc9d16970ebdbef1d95a8973c9be087c9d31c7dd01f30e0eb1e98",
+    "output": "33-2026-spring-19-AI-I.pptx"
+  },
+  {
+    "id": "34",
+    "name": "2026-spring/20_AI_II.pdf",
+    "pages": 28,
+    "size": [
+      1920,
+      1080
+    ],
+    "sha256": "8817072207597f71bdaf301dbe1e57c4dcc88c1850c40ce07be11e4077ecf8df",
+    "output": "34-2026-spring-20-AI-II.pptx"
+  }
+]

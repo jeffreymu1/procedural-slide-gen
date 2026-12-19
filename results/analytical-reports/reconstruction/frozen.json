@@ -1,0 +1,18 @@
+{
+  "size": [
+    1280,
+    720
+  ],
+  "sha256": {
+    "visual_components.py": "795bb5e6a3925d74901b7d65253d6947e63f27e2884047ddd55bddfa4b8735b9",
+    "slide_components.py": "685ac3136bfb1a2a7efe934b188e83b41c4df8c641b2ee37ac58dc01d5a6b9dd",
+    "slidekit/__init__.py": "2c37cdae94a90bf314fbf47d5a9c62e115584d88ba249ecfe453548d91788458",
+    "slidekit/primitives.py": "e940f5b75bb25caa60d8776388e7c5eed7e67a906f4c234506d47a672b4ec0dd",
+    "slidekit/transforms.py": "202f0e609527f467c8aa879437b4c859d769d4048b25e04c65bef3b3cd520340"
+  },
+  "original_library_sha256": {
+    "slidekit/__init__.py": "484e5f3025790ba719283c227e60d3b50f3734c423177761e3952511de493a7f",
+    "slidekit/primitives.py": "0eab4fce913a4c0010c75d61ec73ae7bb3502aa98be1053f9c7c7975580d27ee",
+    "slidekit/transforms.py": "fff848541e17296ae0204081187808f0d4fcdbbc465de3babfa97eff5a147911"
+  }
+}

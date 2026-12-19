@@ -1,0 +1,97 @@
+{
+  "instruction": "Reframe the income comparisons so that the wealthiest neighborhoods serve as the baseline throughout.",
+  "fingerprint": "457a02af72a202151512ea1aa0b0d7322f5988a53f3cc66318dc16d447e82dd3",
+  "pages": [
+    {
+      "page": 1,
+      "required": true,
+      "call_changed": true,
+      "bounds": [
+        53,
+        93,
+        1215,
+        685
+      ],
+      "figure_bounds": [
+        524,
+        107,
+        1173,
+        595
+      ],
+      "issue": ""
+    },
+    {
+      "page": 2,
+      "required": true,
+      "call_changed": true,
+      "bounds": [
+        64,
+        27,
+        1214,
+        637
+      ],
+      "figure_bounds": [
+        217,
+        217,
+        1214,
+        569
+      ],
+      "issue": ""
+    },
+    {
+      "page": 3,
+      "required": true,
+      "call_changed": true,
+      "bounds": [
+        64,
+        83,
+        1190,
+        644
+      ],
+      "figure_bounds": [
+        351,
+        209,
+        819,
+        644
+      ],
+      "issue": ""
+    },
+    {
+      "page": 4,
+      "required": true,
+      "call_changed": true,
+      "bounds": [
+        53,
+        105,
+        1185,
+        595
+      ],
+      "figure_bounds": [
+        585,
+        171,
+        1177,
+        497
+      ],
+      "issue": ""
+    },
+    {
+      "page": 5,
+      "required": true,
+      "call_changed": true,
+      "bounds": [
+        52,
+        90,
+        1212,
+        603
+      ],
+      "figure_bounds": [
+        213,
+        149,
+        613,
+        603
+      ],
+      "issue": ""
+    }
+  ],
+  "status": "unreviewed"
+}

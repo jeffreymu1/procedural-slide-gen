@@ -1,0 +1,32 @@
+[
+  {
+    "topic": "tail-latency",
+    "slides": 3,
+    "original": "writing/tail-latency/original/deck.pptx",
+    "edited": "writing/tail-latency/edited/deck.pptx",
+    "edit_status": "accepted",
+    "edit_request": "Make the performance comparison emphasize the amount of time saved rather than the percentage improvement.",
+    "original_sha256": "1800de3fd2e3178f07febf5ed399192797f82297e6c82df72785429b9e2d28a0",
+    "edited_sha256": "47173921ef155311ff6ab7ce1c8e06161f9ae40e701557e5d632fc45605995e5"
+  },
+  {
+    "topic": "local-first",
+    "slides": 3,
+    "original": "writing/local-first/original/deck.pptx",
+    "edited": "writing/local-first/edited/deck.pptx",
+    "edit_status": "accepted",
+    "edit_request": "Make the synchronization process visually feel like two independent versions of the same document drifting apart and coming back together.",
+    "original_sha256": "68cff5c2e391c2c3e0646a88c2bb340d92255140b9fb35114891c48745b670e7",
+    "edited_sha256": "637bc46db2f75f9169d1e2b8b8b9b0bf1a8d00665bd6d54a999a04ddb015a56e"
+  },
+  {
+    "topic": "xbox",
+    "slides": 5,
+    "original": "writing/xbox/original/deck.pptx",
+    "edited": "writing/xbox/edited/deck.pptx",
+    "edit_status": "accepted",
+    "edit_request": "Make the controller feel like a single physical object that transforms around the needs of the player throughout the demonstration.",
+    "original_sha256": "2912f41bd3304e7ab0da2de2be2292531d58db79c37b72c205e1c35b2bcd20c9",
+    "edited_sha256": "7b108fe494f679faddabc0bbbb56ae6a25fcc81dad226820ef65c9033e8f5d7b"
+  }
+]

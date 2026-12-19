@@ -1,0 +1,45 @@
+{
+  "pages": [
+    {
+      "page": 1,
+      "issues": [],
+      "fixes": []
+    },
+    {
+      "page": 2,
+      "issues": [
+        "The comparison depends on the three faint hands, yet the intact hands dominate, especially P3’s raised palm. At a modest size P1’s outline almost disappears against white. The bold blue sentence groups all three locations far below their referents, so viewers have to search for the evidence behind each description."
+      ],
+      "fixes": [
+        "Make each reported position easy to locate directly on its own illustration. Associate the existing location words with the corresponding faint hand while preserving the source drawings, participant IDs and six-month timing. Identify the positions as the participants’ reports."
+      ]
+    },
+    {
+      "page": 3,
+      "issues": [
+        "The transition from page 2 to the maps leaves two meanings of location easy to confuse. The drawings showed where people felt a hand in space. The scans measure where movement-related activity occurred in the brain. The closing suggestion about using the map to locate sensations is tentative, but the slide never explains which part of the question about the illusion’s origin these scans can answer.",
+        "The 14 scans and two sets of colored patches receive similar prominence. Only the small lower-right key specifies the foot-movement baseline, and the reader reaches the explanation of red after navigating the grid. This makes it difficult to pick out the relevant before-and-after comparison at presentation size."
+      ],
+      "fixes": [
+        "Connect the same three people’s reports to the question of whether a brain representation of their hand survived amputation. Distinguish the observed persistence during movement from the hypothesis that this representation contributes to phantom sensation. The scans do not explain the specific positions reported on page 2.",
+        "Give viewers a readable cue at the maps to compare the location of the red patches across time within each participant. Explain the movement contrasts against foot movements where the colors first appear. Keep the aligned rows, original legend and distinct follow-up times."
+      ]
+    },
+    {
+      "page": 4,
+      "issues": [
+        "The face labels run T, I, P from top to bottom, while the hand labels put I above T and P on the far side. Identical red leaders stop at separate letter keys. The viewer must match initials across the page to see which face site evoked which phantom sensation. The two column headings also suggest the face was only a stimulus site, though the participant felt the touch there too.",
+        "The red points on the three fingertips look like exact reported touch locations. The supplied key identifies the corresponding digits only. The highlighted fingers already express that level of precision."
+      ],
+      "fixes": [
+        "Make each face site directly identifiable by its corresponding phantom digit and make the simultaneous feeling at both sites clear at the comparison itself. Preserve the participant-specific scope, the original privacy mask and the cheek–thumb example.",
+        "Keep the emphasis at the level of the whole digits. Ensure that the hand annotations identify fingers without implying measured points on their tips."
+      ]
+    },
+    {
+      "page": 5,
+      "issues": [],
+      "fixes": []
+    }
+  ]
+}

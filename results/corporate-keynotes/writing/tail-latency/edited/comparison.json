@@ -1,0 +1,61 @@
+{
+  "instruction": "Make the performance comparison emphasize the amount of time saved rather than the percentage improvement.",
+  "fingerprint": "9f0bf3fa908de70276eb8d89e788ce27be036b64fcbf68cfcf1a2145bb8b6d89",
+  "pages": [
+    {
+      "page": 1,
+      "required": true,
+      "call_changed": true,
+      "bounds": [
+        52,
+        96,
+        1220,
+        592
+      ],
+      "figure_bounds": [
+        692,
+        105,
+        1220,
+        584
+      ],
+      "issue": ""
+    },
+    {
+      "page": 2,
+      "required": true,
+      "call_changed": true,
+      "bounds": [
+        98,
+        34,
+        1209,
+        565
+      ],
+      "figure_bounds": [
+        194,
+        193,
+        735,
+        521
+      ],
+      "issue": ""
+    },
+    {
+      "page": 3,
+      "required": true,
+      "call_changed": true,
+      "bounds": [
+        65,
+        38,
+        1188,
+        651
+      ],
+      "figure_bounds": [
+        461,
+        173,
+        944,
+        651
+      ],
+      "issue": ""
+    }
+  ],
+  "status": "unreviewed"
+}

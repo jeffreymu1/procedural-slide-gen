@@ -1,0 +1,149 @@
+{
+  "pages": [
+    {
+      "slide": "reading",
+      "args": {
+        "title": "Racial disparities in speech recognition",
+        "context": "Researchers matched 2,141 pairs of interview clips by age, gender and clip length. They averaged results across five systems for 73 Black and 42 White speakers.",
+        "interpretation": "Word error rate counts words the system replaced, missed or added per 100 words in a human transcript.",
+        "figure": {
+          "visual": "cross_tab",
+          "args": {
+            "rows": [
+              "Overall",
+              "Men",
+              "Women"
+            ],
+            "columns": [
+              "Black speakers",
+              "White speakers"
+            ],
+            "observations": [
+              [
+                35,
+                19
+              ],
+              [
+                41,
+                21
+              ],
+              [
+                30,
+                17
+              ]
+            ],
+            "unit": "%"
+          }
+        },
+        "credit": "Koenecke et al., PNAS (2020), Fig. 1 and Results"
+      }
+    },
+    {
+      "slide": "paired_evidence",
+      "args": {
+        "question": "All five systems made more errors for Black speakers",
+        "first_condition": "Black speakers",
+        "second_condition": "White speakers",
+        "first": {
+          "visual": "estimates",
+          "args": {
+            "groups": [
+              "Apple",
+              "IBM",
+              "Amazon",
+              "Google",
+              "Microsoft"
+            ],
+            "values": [
+              44.9,
+              38.4,
+              31.4,
+              31.3,
+              27.4
+            ],
+            "measure": "Word error rate on interview clips",
+            "unit": "%",
+            "limits": [
+              0,
+              50
+            ],
+            "width": 560,
+            "height": 430
+          }
+        },
+        "second": {
+          "visual": "estimates",
+          "args": {
+            "groups": [
+              "Apple",
+              "IBM",
+              "Amazon",
+              "Google",
+              "Microsoft"
+            ],
+            "values": [
+              23.1,
+              20.1,
+              16.3,
+              18.6,
+              15.0
+            ],
+            "measure": "Word error rate on interview clips",
+            "unit": "%",
+            "limits": [
+              0,
+              50
+            ],
+            "width": 560,
+            "height": 430
+          }
+        },
+        "explanation": "Microsoft had the lowest error rates for both groups. It made about 12 more errors per 100 words for Black speakers than for White speakers.",
+        "credit": "Koenecke et al., PNAS (2020), Fig. 1"
+      }
+    },
+    {
+      "slide": "finding",
+      "args": {
+        "result": "The gap persisted for identical phrases",
+        "interpretation": "Researchers matched 206 utterances by wording, gender and approximate age. Word choice alone cannot explain the gap. The authors suggest that the way systems process speech sounds also matters.",
+        "qualification": "Black speakers came from the eastern US and White speakers from California, so regional differences could also play a role.",
+        "figure": {
+          "visual": "estimates",
+          "args": {
+            "groups": [
+              "Apple",
+              "IBM",
+              "Amazon",
+              "Google",
+              "Microsoft"
+            ],
+            "values": [
+              28,
+              21,
+              18,
+              17,
+              13
+            ],
+            "reference": [
+              12,
+              10,
+              8,
+              11,
+              7
+            ],
+            "mode": "difference",
+            "measure": "Extra errors per 100 words for Black speakers",
+            "width": 650,
+            "height": 510,
+            "limits": [
+              0,
+              20
+            ]
+          }
+        },
+        "credit": "Koenecke et al., PNAS (2020), Table 2"
+      }
+    }
+  ]
+}

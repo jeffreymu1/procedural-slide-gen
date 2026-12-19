@@ -1,0 +1,32 @@
+[
+  {
+    "topic": "predictions",
+    "slides": 3,
+    "original": "writing/predictions/original/deck.pptx",
+    "edited": "writing/predictions/edited/deck.pptx",
+    "edit_status": "accepted",
+    "edit_request": "Make the discrepancy between the prediction and the actual data much more subtle.",
+    "original_sha256": "eb3b381c93b2008e1f709b90d3dead2b3906d84c4f4ae940e8175301d3249ae4",
+    "edited_sha256": "abefb0785669a34525df7b6662c434b17a10ecbfc40492904f697ba40c4dffd7"
+  },
+  {
+    "topic": "epistemic-action",
+    "slides": 3,
+    "original": "writing/epistemic-action/original/deck.pptx",
+    "edited": "writing/epistemic-action/edited/deck.pptx",
+    "edit_status": "accepted",
+    "edit_request": "Make the solution visually emerge from the act of manipulating the objects, so that the audience experiences the cognitive benefit themselves.",
+    "original_sha256": "2143f815271ece38e9e936e8a145f480f748436b3cd02cc682a9459b8b6f4978",
+    "edited_sha256": "b1cafeabca0cf5ffcb6aac3614ead25dd5fc68954dfc0390bf4633c0fba923f8"
+  },
+  {
+    "topic": "phantom-limb",
+    "slides": 5,
+    "original": "writing/phantom-limb/original/deck.pptx",
+    "edited": "writing/phantom-limb/edited/deck.pptx",
+    "edit_status": "accepted",
+    "edit_request": "Visually distinguish the physically present limb from the perceived phantom limb using transparency and overlapping representations.",
+    "original_sha256": "febf7f6141b15fdd9154726948043f62f5f1e18ac75742d38f34a40c44d9776b",
+    "edited_sha256": "e9e61f80a57447752ce867900a73ee24d1a0344b66bb4e89059b2cab8a1b46f4"
+  }
+]

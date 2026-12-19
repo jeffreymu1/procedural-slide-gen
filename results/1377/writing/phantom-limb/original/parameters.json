@@ -1,0 +1,169 @@
+{
+  "pages": [
+    {
+      "slide": "exhibit",
+      "args": {
+        "title": "The phantom limb illusion",
+        "figure": {
+          "visual": "picture",
+          "args": {
+            "file": "phantom.png",
+            "crop": [
+              0,
+              0.24,
+              1,
+              0.69
+            ],
+            "width": 1760,
+            "height": 710
+          }
+        },
+        "caption": "After an amputation, a person can still feel the missing limb. The blue outline shows where someone might feel a hand, even though they can’t see one there.",
+        "credit": "Schone et al. (2025), Fig. 1b"
+      }
+    },
+    {
+      "slide": "exhibit",
+      "args": {
+        "title": "Where did each person feel the missing hand?",
+        "figure": {
+          "visual": "picture",
+          "args": {
+            "file": "positions.png",
+            "labels": [
+              "P1 above the table",
+              "P2 near the chest",
+              "P3 near the waist"
+            ],
+            "targets": [
+              [
+                0.29,
+                0.74
+              ],
+              [
+                0.473,
+                0.597
+              ],
+              [
+                0.86,
+                0.69
+              ]
+            ],
+            "width": 1770,
+            "height": 720
+          }
+        },
+        "caption": "The faint outlines show where each participant reported feeling a phantom hand six months after surgery.",
+        "credit": "Schone et al. (2025), Fig. 1b"
+      }
+    },
+    {
+      "slide": "experiment",
+      "args": {
+        "credit": "Schone et al. (2025), Fig. 1d",
+        "instruction": "Did the brain retain its map of the missing hand?",
+        "conditions": "Each row follows one of the same three people. The colored areas were more active during hand movements (red) or lip movements (blue) than during foot movements.",
+        "stimulus": {
+          "visual": "picture",
+          "args": {
+            "file": "maps.png",
+            "width": 1730,
+            "height": 620
+          }
+        },
+        "outcome": "In each row, moving the phantom hand activated much the same region (red) as moving the hand before surgery. This lasting map may contribute to phantom sensations."
+      }
+    },
+    {
+      "slide": "pair",
+      "args": {
+        "title": "One touch on the face produced two sensations",
+        "first_condition": "Touch felt on the face",
+        "first": {
+          "visual": "picture",
+          "args": {
+            "file": "arch-001.jpg",
+            "crop": [
+              0.234,
+              0.29,
+              0.723,
+              0.907
+            ],
+            "width": 860,
+            "height": 600,
+            "labels": [
+              "Thumb",
+              "Index finger",
+              "Pinky"
+            ],
+            "targets": [
+              [
+                0.577,
+                0.615
+              ],
+              [
+                0.489,
+                0.66
+              ],
+              [
+                0.517,
+                0.775
+              ]
+            ]
+          }
+        },
+        "first_note": "In this psychophysics test, researchers varied where they touched one participant’s face and asked where the touch was felt.",
+        "second_condition": "Simultaneous touch in a phantom finger",
+        "second": {
+          "visual": "hand",
+          "args": {
+            "skin": "#DCEFFC",
+            "outline": "#346994",
+            "finger_colors": [
+              "#91C5EB",
+              "#91C5EB",
+              "",
+              "",
+              "#91C5EB"
+            ],
+            "width": 860,
+            "height": 600
+          }
+        },
+        "second_note": "Each spot corresponded to a specific finger. A touch to the cheek also felt like a touch to the thumb.",
+        "credit": "Ramachandran & Rogers-Ramachandran (2000), Fig. 2"
+      }
+    },
+    {
+      "slide": "explanation",
+      "args": {
+        "heading": "Can sight change how a phantom hand feels?",
+        "figure": {
+          "visual": "picture",
+          "args": {
+            "file": "arch-002.jpg",
+            "width": 1040,
+            "height": 895,
+            "labels": [
+              "Intact hand",
+              "Reflection"
+            ],
+            "targets": [
+              [
+                0.103,
+                0.46
+              ],
+              [
+                0.529,
+                0.365
+              ]
+            ]
+          }
+        },
+        "account": "Participants watched their intact hand move in a mirror. The mirror stood upright between the arms, so the reflection appeared in place of the missing hand.",
+        "consequence": "Six of ten participants felt their phantom hand move. For them, seeing one hand move could change how the other felt.",
+        "credit": "Ramachandran & Rogers-Ramachandran (1996, 2000, Fig. 3)"
+      }
+    }
+  ]
+}

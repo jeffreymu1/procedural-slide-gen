@@ -1,0 +1,61 @@
+{
+  "instruction": "Make it immediately apparent whether the systems that perform better overall are also the ones with smaller racial disparities.",
+  "fingerprint": "f048d1654a8b5b69dfa3183f4976551ac3c3245dbd31f4d8b77aecfa6b6fa77f",
+  "pages": [
+    {
+      "page": 1,
+      "required": true,
+      "call_changed": true,
+      "bounds": [
+        53,
+        59,
+        1219,
+        626
+      ],
+      "figure_bounds": [
+        680,
+        179,
+        1219,
+        593
+      ],
+      "issue": ""
+    },
+    {
+      "page": 2,
+      "required": true,
+      "call_changed": true,
+      "bounds": [
+        64,
+        29,
+        1199,
+        637
+      ],
+      "figure_bounds": [
+        203,
+        197,
+        1025,
+        634
+      ],
+      "issue": ""
+    },
+    {
+      "page": 3,
+      "required": true,
+      "call_changed": true,
+      "bounds": [
+        53,
+        74,
+        1218,
+        603
+      ],
+      "figure_bounds": [
+        213,
+        149,
+        702,
+        603
+      ],
+      "issue": ""
+    }
+  ],
+  "status": "unreviewed"
+}

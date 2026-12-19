@@ -1,0 +1,130 @@
+{
+  "pages": [
+    {
+      "slide": "evidence",
+      "args": {
+        "heading": "Introducing the Xbox Adaptive Controller",
+        "context": "For gamers with limited mobility, gripping a controller can make it hard to reach the buttons. This one rests on a table so you can play without holding it.",
+        "figure": {
+          "visual": "picture",
+          "args": {
+            "file": "controller.jpg",
+            "wide": true
+          }
+        },
+        "credit": "Xbox Wire"
+      }
+    },
+    {
+      "slide": "briefing",
+      "args": {
+        "claim": "A button you can move",
+        "explanation": "Even a large button can be hard to reach. Choose a switch that suits you, like the large green one or the smaller red one, and place it where you can press it comfortably.",
+        "figure": {
+          "visual": "picture",
+          "args": {
+            "file": "cords-1024.jpg"
+          }
+        },
+        "credit": "Microsoft Story Labs"
+      }
+    },
+    {
+      "slide": "walkthrough",
+      "args": {
+        "conditions": "Using a switch as the A button",
+        "figure": {
+          "visual": "picture",
+          "args": {
+            "file": "AdptvCntlr_Bck_RGB-1024.png",
+            "region": [
+              0.049,
+              0.05,
+              0.275,
+              0.96
+            ],
+            "points": [
+              [
+                0.256,
+                0.54
+              ]
+            ],
+            "labels": [
+              "A jack"
+            ],
+            "caption": "The back panel has 19 labeled 3.5 mm input jacks.",
+            "credit": "Microsoft, Xbox Adaptive Controller specifications"
+          }
+        },
+        "steps": [
+          "Find the jack marked A on the back of the controller.",
+          "Plug the switch into the A jack.",
+          "Place the switch within reach and press it."
+        ],
+        "consequence": "The game responds as if you pressed A on the controller."
+      }
+    },
+    {
+      "slide": "paired",
+      "args": {
+        "question": "Two controllers for one player",
+        "left_label": "Both controllers within reach",
+        "right_label": "An example with Xbox Copilot",
+        "left": {
+          "visual": "picture",
+          "args": {
+            "file": "pluggedin-gamers-1024.jpg",
+            "compact": true,
+            "credit": "Microsoft Story Labs"
+          }
+        },
+        "right": {
+          "visual": "topology",
+          "args": {
+            "compact": true,
+            "tiers": [
+              [
+                "Thumbstick",
+                "Switch"
+              ],
+              [
+                "Standard controller",
+                "Adaptive Controller"
+              ],
+              [
+                "Copilot"
+              ]
+            ],
+            "links": [
+              [
+                "Thumbstick",
+                "Standard controller"
+              ],
+              [
+                "Switch",
+                "Adaptive Controller"
+              ],
+              [
+                "Standard controller",
+                "Copilot"
+              ],
+              [
+                "Adaptive Controller",
+                "Copilot"
+              ]
+            ]
+          }
+        },
+        "interpretation": "Copilot lets you steer with the thumbstick on one controller and press A with a switch on the other."
+      }
+    },
+    {
+      "slide": "keynote",
+      "args": {
+        "statement": "Xbox Adaptive Controller",
+        "context": "Coming to the Microsoft Store later in 2018 for $99.99 in the U.S. Works with Xbox One and Windows 10. External switches and joysticks sold separately.",
+        "speaker": "Xbox Wire"
+      }
+    }
+  ]
+}

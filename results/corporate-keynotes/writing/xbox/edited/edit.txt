@@ -1,0 +1,1 @@
+Make the controller feel like a single physical object that transforms around the needs of the player throughout the demonstration.

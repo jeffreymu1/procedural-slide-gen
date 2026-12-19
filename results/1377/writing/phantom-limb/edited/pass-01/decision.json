@@ -1,0 +1,148 @@
+{
+  "status": "rejected",
+  "comparison": {
+    "instruction": "Visually distinguish the physically present limb from the perceived phantom limb using transparency and overlapping representations.",
+    "fingerprint": "b8ba0aedbdf79b88421676f2182459f770bfdd7b353f9cab728a5d3f7dfd157a",
+    "pages": [
+      {
+        "page": 1,
+        "required": true,
+        "call_changed": true,
+        "bounds": [
+          62,
+          52,
+          1845,
+          1007
+        ],
+        "figure_bounds": [
+          80,
+          201,
+          1840,
+          867
+        ],
+        "issue": ""
+      },
+      {
+        "page": 2,
+        "required": true,
+        "call_changed": true,
+        "bounds": [
+          61,
+          51,
+          1794,
+          983
+        ],
+        "figure_bounds": [
+          152,
+          257,
+          1779,
+          855
+        ],
+        "issue": ""
+      },
+      {
+        "page": 3,
+        "required": true,
+        "call_changed": true,
+        "bounds": [
+          65,
+          51,
+          1881,
+          1065
+        ],
+        "figure_bounds": [
+          244,
+          254,
+          1844,
+          856
+        ],
+        "issue": ""
+      },
+      {
+        "page": 4,
+        "required": true,
+        "call_changed": true,
+        "bounds": [
+          990,
+          288,
+          1851,
+          981
+        ],
+        "figure_bounds": [
+          990,
+          288,
+          1851,
+          850
+        ],
+        "issue": ""
+      },
+      {
+        "page": 5,
+        "required": true,
+        "call_changed": true,
+        "bounds": [
+          64,
+          51,
+          1851,
+          962
+        ],
+        "figure_bounds": [
+          244,
+          119,
+          1851,
+          930
+        ],
+        "issue": ""
+      }
+    ],
+    "status": "unreviewed"
+  },
+  "review": {
+    "fingerprint": "b8ba0aedbdf79b88421676f2182459f770bfdd7b353f9cab728a5d3f7dfd157a",
+    "original_assessment": "The original connects reported hand positions to brain maps, then tests how touch and vision affect sensation. Its opening already depicts a translucent hand. The long leader across P1 and the finger names attached to facial sites make some correspondences harder to follow.",
+    "pages": [
+      {
+        "page": 1,
+        "satisfied": true,
+        "evidence": "P3’s opaque raised hand is now visible alongside the translucent hand superimposed on her shirt. Separate pointers locate the physical hand and the felt position.",
+        "original_clear": true,
+        "edited_clear": true,
+        "clarity": "The original explains the blue extension after amputation. The edit identifies P3 as a participant and ties her report near the waist directly to the outline."
+      },
+      {
+        "page": 2,
+        "satisfied": false,
+        "evidence": "The same three portraits already show the identical transparent hands in the same positions. Enlarging the panel and removing leaders makes them easier to inspect but leaves the physical and phantom representations unchanged.",
+        "original_clear": true,
+        "edited_clear": true,
+        "clarity": "The original location labels help locate the faint hands despite a line crossing P1. The enlarged figures and caption still connect all three positions to the six-month reports."
+      },
+      {
+        "page": 3,
+        "satisfied": true,
+        "evidence": "A close view of P2 now shows a translucent hand over the chest and a dotted continuation from the solid residual arm. Both are identified beside the scans of the movement task.",
+        "original_clear": true,
+        "edited_clear": true,
+        "clarity": "The original gives the scans more room. Individual dates are tiny in the edit, but the red and blue regions remain visible across each row and the captions explain the comparison before and after surgery."
+      },
+      {
+        "page": 4,
+        "satisfied": true,
+        "evidence": "The detached finger diagram becomes a translucent blue hand extending from behind the rounded end of the opaque arm, showing where a phantom touch could be felt.",
+        "original_clear": true,
+        "edited_clear": true,
+        "clarity": "Both explain the facial touch test. The edit loses the three finger highlights, but the cheek-to-thumb example still explains what the finger names beside the face mean."
+      },
+      {
+        "page": 5,
+        "satisfied": true,
+        "evidence": "A new full panel shows the solid arm in front of the base of the translucent hand. The mirror photograph separately identifies the intact hand and its reflection, keeping the felt hand distinct from both.",
+        "original_clear": true,
+        "edited_clear": true,
+        "clarity": "The original labels the mirror setup clearly. The edited headings separate sight from sensation, and the six-of-ten report remains legible."
+      }
+    ],
+    "sequence_satisfied": false,
+    "rationale": "The edit makes the distinction visible in the opening case, scan example and both sensory tests. Page 2 retains the original overlays with only a larger crop and changed labeling, so the requested visual change does not extend to every page."
+  }
+}

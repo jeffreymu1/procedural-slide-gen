@@ -1,0 +1,1 @@
+Make the synchronization process visually feel like two independent versions of the same document drifting apart and coming back together.

@@ -1,0 +1,117 @@
+{
+  "pages": [
+    {
+      "slide": "briefing",
+      "args": {
+        "claim": "Saving in a local-first app",
+        "explanation": "A local-first app reads and writes data on the user’s device. Suppose a shared list has one open task, “Water plants.” If you add “Buy milk” offline, it’s still there when you reopen the app. The edit syncs with other devices when you reconnect.",
+        "figure": {
+          "visual": "code_trace",
+          "args": {
+            "lines": [
+              "async function addTask(title) {",
+              "  const task = { title, done: false }",
+              "  await localDB.todos.add(task)",
+              "  render(await localDB.todos.all())",
+              "}",
+              "",
+              "await addTask(\"Buy milk\")"
+            ],
+            "observations": [
+              "",
+              "",
+              "Saved on disk",
+              "Visible offline",
+              "",
+              "",
+              ""
+            ],
+            "executing": 3
+          }
+        },
+        "credit": "Kleppmann et al., Local-first software (2019)"
+      }
+    },
+    {
+      "slide": "paired",
+      "args": {
+        "question": "What gets lost if one copy replaces the other?",
+        "left_label": "Device 1 adds a task offline",
+        "right_label": "Device 2 checks off a task offline",
+        "left": {
+          "visual": "interface",
+          "args": {
+            "fields": [
+              "Task 1",
+              "Task 2"
+            ],
+            "values": [
+              "Water plants (open)",
+              "Buy milk (open)"
+            ],
+            "focus": "Task 2",
+            "compact": true,
+            "status": "Missing the checkmark"
+          }
+        },
+        "right": {
+          "visual": "interface",
+          "args": {
+            "fields": [
+              "Task 1",
+              "Task 2"
+            ],
+            "values": [
+              "Water plants (done)",
+              "Buy milk (open)"
+            ],
+            "focus": "Task 1",
+            "checked": [
+              "Task 1"
+            ],
+            "hidden": [
+              "Task 2"
+            ],
+            "compact": true,
+            "status": "Missing “Buy milk”"
+          }
+        }
+      }
+    },
+    {
+      "slide": "evidence",
+      "args": {
+        "heading": "How the two lists converge",
+        "context": "When the devices reconnect, they exchange edits from the offline copies on the left. Both apply the merge rules of a conflict-free replicated data type (CRDT) and end up with the same list.",
+        "figure": {
+          "visual": "picture",
+          "args": {
+            "file": "crdt-example.png",
+            "wide": true,
+            "region": [
+              0.4266,
+              0.017,
+              1,
+              1
+            ],
+            "points": [
+              [
+                0.909,
+                0.201
+              ],
+              [
+                0.957,
+                0.834
+              ]
+            ],
+            "labels": [
+              "Device 1 receives the checkmark.",
+              "Device 2 receives “Buy milk.”"
+            ]
+          }
+        },
+        "credit": "Kleppmann et al., Local-first software (2019), CRDT example"
+      }
+    }
+  ]
+}

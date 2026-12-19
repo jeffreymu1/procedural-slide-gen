@@ -1,0 +1,53 @@
+{
+  "pages": [
+    {
+      "page": 1,
+      "issues": [
+        "The map dominates the opening, but its key and lower-left ranking are too small to read at presentation size. The source labels differences with % signs, and a viewer who can pick out the pink cluster still has to decipher the inset to find out why Bridgeport–Stamford and Baltimore are singled out next."
+      ],
+      "fixes": [
+        "Keep the link between shade and summer heat, the local income comparison and the 92-of-100 finding. Make the map's color meanings and leading two areas readable next to the geography, with the high-minus-low cover differences identified as percentage points. Preserve the source panel and credit."
+      ]
+    },
+    {
+      "page": 2,
+      "issues": [
+        "The turn from the national map to population density is the hardest transition. The question asks whether the gaps persist, but the audience has no reason yet to suspect that the mix of dense and sparse blocks matters. The units for the row ranges appear only after both grids.",
+        "The darkest cells emphasize where cover is greatest. The finding that the income ordering reverses is much harder to see in the pale bottom rows. The reversal actually starts at 4,000–8,000 in Bridgeport–Stamford and only above 8,000 in Baltimore. The common caption misses that distinction."
+      ],
+      "fixes": [
+        "Establish at the point of comparison that denser blocks generally had less canopy and the income groups differed in where people lived. Identify the density bands in residents per km² where the row labels begin.",
+        "Keep the two grids aligned on the same scale. Attach a readable cue to the pairs where the higher-income group first has less cover in each area so viewers can spot the change without comparing every printed percentage."
+      ]
+    },
+    {
+      "page": 3,
+      "issues": [
+        "The temperature heading defines bottom minus top. The adjacent values such as “54.2 pt tree cover gap” use the opposite subtraction without saying so. Reading the same direction across the row would reverse the study's result."
+      ],
+      "fixes": [
+        "Identify the cover column once as the top income quarter minus the bottom quarter in percentage points. Retain the temperature direction, the order by cover gap and the equal 3.0 °C readings for Baltimore and New Haven."
+      ]
+    },
+    {
+      "page": 4,
+      "issues": [
+        "The scatterplot supports the broad association, but the horizontal scale extends left of zero with no vertical zero reference. It is hard to see which areas fall outside the 88 with both gaps positive, especially near the origin. The plotted 0.0 °C differences are rounded S4 readings.",
+        "The orange callout locates Providence correctly, but the Milwaukee point directly below it at the same reported cover gap is anonymous. The next slide changes to temperature bars, losing the one view where the common cover gap and different heat gaps are simultaneously visible."
+      ],
+      "fixes": [
+        "Make both zero boundaries easy to locate and distinguish the count based on the displayed S4 values from a claim about unrounded differences. Keep the fitted trend and the full range of observations.",
+        "Identify Milwaukee at 29.3 percentage points and 2.5 °C alongside the existing Providence annotation. Keep the scatterplot geometry fixed so the audience can see the vertical separation at one cover gap before the close."
+      ]
+    },
+    {
+      "page": 5,
+      "issues": [
+        "“The tree cover gap was identical” overstates the precision of Table S4, which reports both gaps to one decimal place. The headline emphasizes a city-to-city ratio, leaving the viewer to infer what this pair contributes to the strong association on page 4."
+      ],
+      "fixes": [
+        "Tie the comparison to the shared reported value of 29.3 percentage points and make the implication explicit. A given cover gap alone does not determine the summer surface temperature gap. Keep the accurate 5.4 °C and 2.5 °C comparison and the limits on causal and air-temperature claims."
+      ]
+    }
+  ]
+}

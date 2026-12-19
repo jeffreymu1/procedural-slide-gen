@@ -1,0 +1,31 @@
+{
+  "pages": [
+    {
+      "page": 1,
+      "issues": [
+        "The 1.8 billion rural residents offline give the comparison a clear human stake. But the bold 35-point finding sits across the slide from its evidence. The equally prominent Online and Offline columns and the change in text color between 48% and 52% draw attention across the rural row when the relevant comparison runs down the Online column."
+      ],
+      "fixes": [
+        "Tie the 35-point finding directly to the 83% urban and 48% rural Internet-use rates. Keep the offline count as motivation and make the two online rates the easiest pair to find and read together."
+      ]
+    },
+    {
+      "page": 2,
+      "issues": [
+        "Page 1 raises the question of how the urban–rural gap varies within income groups. The two separate baselines here favor comparing low with high income within each residence category. The closing 72- and 49-point differences are correct for that comparison, but the audience must switch directions again on page 3 to understand how 46% and 16% yield the first 30-point gap."
+      ],
+      "fixes": [
+        "Make each group's urban and rural endpoints directly comparable on a shared scale. Keep the four groups in their current order and retain all eight percentages. Connect the interpretation to the distance between each pair so the audience can see which difference page 3 measures. If retaining the cross-income differences, explain how the larger rural spread relates to the smaller urban–rural gap in high-income countries."
+      ]
+    },
+    {
+      "page": 3,
+      "issues": [
+        "The highlighted World bar clearly shows that 35 points exceeds both 30-point gaps. The explanation that the income mix differs leaves out how this can happen. A viewer treating the world result as an average of the four gaps still has to work out what was averaged separately."
+      ],
+      "fixes": [
+        "Connect the World result to the two rates from page 1. Explain that the 83% urban rate and 48% rural rate each weight the income groups by their shares of the respective population, then the two rates are subtracted. Preserve the World emphasis, the two equal 30-point bars at published precision and the 19- and 7-point comparisons."
+      ]
+    }
+  ]
+}

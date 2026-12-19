@@ -1,0 +1,122 @@
+{
+  "pages": [
+    {
+      "slide": "reading",
+      "args": {
+        "title": "Closing the rural Internet gap",
+        "context": "ITU estimates that 1.8 billion of the 2.6 billion people offline in 2024 lived in rural areas. Worldwide, 48 of every 100 rural residents used the Internet, compared with 83 of every 100 urban residents.",
+        "interpretation": "If current users stayed online, another 35 of those 100 rural residents would need to go online to match the urban rate.",
+        "figure": {
+          "visual": "transfers",
+          "args": {
+            "origins": [
+              "Online in 2024",
+              "Offline in 2024"
+            ],
+            "destinations": [
+              "Online at urban rate",
+              "Still offline"
+            ],
+            "amounts": [
+              [
+                48,
+                0
+              ],
+              [
+                35,
+                17
+              ]
+            ],
+            "focus_origin": "Offline in 2024",
+            "focus_destination": "Online at urban rate"
+          }
+        },
+        "credit": "ITU, Facts and Figures 2024, p. 7"
+      }
+    },
+    {
+      "slide": "exhibit",
+      "args": {
+        "title": "How much would rural Internet use need to rise?",
+        "setup": "In each country income group, the target is the share of urban residents who used the Internet in 2024.",
+        "figure": {
+          "visual": "estimates",
+          "args": {
+            "groups": [
+              "Low income",
+              "Lower middle income",
+              "Upper middle income",
+              "High income"
+            ],
+            "values": [
+              46,
+              73,
+              88,
+              95
+            ],
+            "reference": [
+              16,
+              43,
+              69,
+              88
+            ],
+            "measure": "Rural increase needed to match urban use (percentage points)",
+            "notes": [
+              "Rural 16% to urban 46%",
+              "Rural 43% to urban 73%",
+              "Rural 69% to urban 88%",
+              "Rural 88% to urban 95%"
+            ],
+            "unit": "%",
+            "limits": [
+              0,
+              35
+            ],
+            "width": 1152,
+            "mode": "difference",
+            "focus": "max"
+          }
+        },
+        "credit": "ITU, Facts and Figures 2024, p. 7"
+      }
+    },
+    {
+      "slide": "finding",
+      "args": {
+        "result": "Rural use would need to nearly triple in low-income countries",
+        "interpretation": "A rise of 30 percentage points from a rural rate of 16% means about 188% growth. The same rise from 43% in lower-middle-income countries means about 70% growth.",
+        "qualification": "Growth is the gap in percentage points divided by the rural rate. The estimates use ITU’s rounded 2024 figures.",
+        "figure": {
+          "visual": "estimates",
+          "args": {
+            "groups": [
+              "World",
+              "Low income",
+              "Lower middle income",
+              "Upper middle income",
+              "High income"
+            ],
+            "values": [
+              73,
+              188,
+              70,
+              28,
+              8
+            ],
+            "mode": "level",
+            "measure": "Rural Internet use growth needed to match urban use",
+            "unit": "%",
+            "focus": "max",
+            "limits": [
+              0,
+              200
+            ],
+            "width": 650,
+            "height": 510
+          }
+        },
+        "credit": "ITU, Facts and Figures 2024, p. 7"
+      }
+    }
+  ]
+}

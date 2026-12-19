@@ -1,0 +1,91 @@
+{
+  "pages": [
+    {
+      "slide": "explanation",
+      "args": {
+        "figure": {
+          "visual": "picture",
+          "args": {
+            "file": "alignment.png",
+            "width": 690,
+            "height": 900
+          }
+        },
+        "heading": "A long drop in Tetris",
+        "account": "You can slide the falling bar left or right. The drop key sends it straight down. To clear the bottom row, you need to fill its only gap.",
+        "consequence": "From this height, it’s hard to judge the alignment. Would you drop the bar now?",
+        "credit": "Kirsh & Maglio (1994), Fig. 14"
+      }
+    },
+    {
+      "slide": "exhibit",
+      "args": {
+        "title": "Why move away from the gap?",
+        "figure": {
+          "visual": "picture",
+          "args": {
+            "file": "wall-check.png",
+            "width": 1730,
+            "height": 705
+          }
+        },
+        "caption": "The bar is over the gap in column 7 from the left. Three squares lie to its right in the bottom row. Kirsh and Maglio observed this detour and suggested players used it to check alignment.",
+        "credit": "Kirsh & Maglio (1994), Fig. 14"
+      }
+    },
+    {
+      "slide": "experiment",
+      "args": {
+        "instruction": "Epistemic action",
+        "conditions": "An epistemic action is a physical move whose main purpose is to make thinking easier or more reliable.",
+        "stimulus": {
+          "visual": "trace",
+          "args": {
+            "stages": [
+              "Start",
+              "Right wall",
+              "Tap left",
+              "Tap left",
+              "Tap left"
+            ],
+            "variables": [
+              "Column from left",
+              "Left taps from wall"
+            ],
+            "states": [
+              [
+                "7",
+                "10",
+                "9",
+                "8",
+                "7 (gap)"
+              ],
+              [
+                "—",
+                "0",
+                "1",
+                "2",
+                "3"
+              ]
+            ],
+            "highlight_changes": false,
+            "focus": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                4
+              ]
+            ],
+            "width": 1740,
+            "height": 430
+          }
+        },
+        "outcome": "The wall gives the player a known position even if the starting column was uncertain. Counting three taps left checks the alignment. Dropping the bar serves the pragmatic goal of filling the gap.",
+        "credit": "Kirsh & Maglio (1994), pp. 513–514"
+      }
+    }
+  ]
+}

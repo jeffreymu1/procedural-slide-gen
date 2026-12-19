@@ -1,0 +1,141 @@
+{
+  "pages": [
+    {
+      "slide": "evidence",
+      "args": {
+        "heading": "Introducing the Xbox Adaptive Controller",
+        "context": "For gamers with limited mobility, gripping a controller can make it hard to reach the buttons. This one rests on a table so you can play without holding it.",
+        "figure": {
+          "visual": "picture",
+          "args": {
+            "file": "controller.jpg",
+            "wide": true
+          }
+        },
+        "credit": "Xbox Wire"
+      }
+    },
+    {
+      "slide": "briefing",
+      "args": {
+        "claim": "A button you can move",
+        "explanation": "Even a large button can be hard to reach. Choose a switch that suits you, like the large green one or the smaller red one, and place it where you can press it comfortably.",
+        "figure": {
+          "visual": "picture",
+          "args": {
+            "file": "cords-1024.jpg"
+          }
+        },
+        "credit": "Microsoft Story Labs"
+      }
+    },
+    {
+      "slide": "paired",
+      "args": {
+        "question": "Pressing A with your foot",
+        "left_label": "Example with a floor switch",
+        "right_label": "The back of the controller",
+        "left": {
+          "visual": "picture",
+          "args": {
+            "file": "switch-illustration.png",
+            "region": [
+              0.342,
+              0.58,
+              0.948,
+              1
+            ],
+            "compact": true,
+            "caption": "The game reads each tap as an A button press."
+          }
+        },
+        "right": {
+          "visual": "picture",
+          "args": {
+            "file": "AdptvCntlr_Bck_RGB-1024.png",
+            "region": [
+              0.049,
+              0.05,
+              0.275,
+              0.96
+            ],
+            "points": [
+              [
+                0.256,
+                0.54
+              ]
+            ],
+            "labels": [
+              "Switch cable plugs into A"
+            ],
+            "caption": "The controller has 19 labeled 3.5 mm input jacks.",
+            "credit": "Microsoft, Xbox Adaptive Controller specifications",
+            "compact": true
+          }
+        }
+      }
+    },
+    {
+      "slide": "paired",
+      "args": {
+        "question": "Steering with a familiar thumbstick",
+        "left_label": "Both controllers within reach",
+        "right_label": "Example with Xbox Copilot",
+        "left": {
+          "visual": "picture",
+          "args": {
+            "file": "pluggedin-gamers-1024.jpg",
+            "compact": true,
+            "credit": "Microsoft Story Labs",
+            "caption": "Xbox Copilot lets you pair a standard controller with the Adaptive Controller and use both as one."
+          }
+        },
+        "right": {
+          "visual": "topology",
+          "args": {
+            "compact": true,
+            "tiers": [
+              [
+                "Thumbstick to steer",
+                "Foot switch for A"
+              ],
+              [
+                "Standard controller",
+                "Adaptive Controller"
+              ],
+              [
+                "One player"
+              ]
+            ],
+            "links": [
+              [
+                "Thumbstick to steer",
+                "Standard controller"
+              ],
+              [
+                "Foot switch for A",
+                "Adaptive Controller"
+              ],
+              [
+                "Standard controller",
+                "One player"
+              ],
+              [
+                "Adaptive Controller",
+                "One player"
+              ]
+            ]
+          }
+        }
+      }
+    },
+    {
+      "slide": "keynote",
+      "args": {
+        "statement": "Xbox Adaptive Controller",
+        "context": "Coming to the Microsoft Store later in 2018 for $99.99 in the U.S. Works with Xbox One and Windows 10. External switches and joysticks sold separately.",
+        "speaker": "Xbox Wire  •  Microsoft, Xbox Adaptive Controller specifications"
+      }
+    }
+  ]
+}

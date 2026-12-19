@@ -1,0 +1,1 @@
+Create 3 slides introducing the concept of local-first software to an audience of application developers.

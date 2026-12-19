@@ -1,0 +1,552 @@
+[
+  {
+    "id": "01",
+    "name": "adrianco/ARC203_Cockcroft Innovation at Speed_PR.pptx",
+    "pages": 120,
+    "size": [
+      1536,
+      864
+    ],
+    "sha256": "e1733b67ee4c940ef5e5beb212f5c13c7d76da657e220d18f17299162a27913d",
+    "output": "01-adrianco-ARC203-Cockcroft-Innovation-at-Speed-PR.pptx"
+  },
+  {
+    "id": "02",
+    "name": "adrianco/ARC335-R Designing for Failure - PR.pptx",
+    "pages": 54,
+    "size": [
+      1536,
+      864
+    ],
+    "sha256": "30f1eeb588a65a6394a9e91a332aa8a5f5cbedbe44a4549dccf947ecc024edd8",
+    "output": "02-adrianco-ARC335-R-Designing-for-Failure-PR.pptx"
+  },
+  {
+    "id": "03",
+    "name": "adrianco/Adrian - Serverless For Your Organization_v05a.pptx",
+    "pages": 95,
+    "size": [
+      1536,
+      864
+    ],
+    "sha256": "799b00dd95d1e7611f2e6313cee6e114fa4e68c790362e62bf6c2d5906aadf37",
+    "output": "03-adrianco-Adrian-Serverless-For-Your-Organization-v05a.pptx"
+  },
+  {
+    "id": "04",
+    "name": "adrianco/CloudNative.pptx",
+    "pages": 51,
+    "size": [
+      960,
+      720
+    ],
+    "sha256": "cfd18c93066e9a1d0558c224c38699e0a9aef55581e3ffe0278abce4f2d85b47",
+    "output": "04-adrianco-CloudNative.pptx"
+  },
+  {
+    "id": "05",
+    "name": "adrianco/CommunityDay_Adrian.pptx",
+    "pages": 150,
+    "size": [
+      960,
+      540
+    ],
+    "sha256": "3b0cfca7df0ac7e00ede917c06575f5e5e7dc4fb09a9198268c3d69d76aa8b7b",
+    "output": "05-adrianco-CommunityDay-Adrian.pptx"
+  },
+  {
+    "id": "06",
+    "name": "adrianco/Evolution Rapid Development ServerlessConf.pptx",
+    "pages": 62,
+    "size": [
+      960,
+      540
+    ],
+    "sha256": "46dd99389f45584082aaeb51b7ee08e3e59b4382926d7600ac43ca6135c023d4",
+    "output": "06-adrianco-Evolution-Rapid-Development-ServerlessConf.pptx"
+  },
+  {
+    "id": "07",
+    "name": "adrianco/History_of_Chaos_v05a.pptx",
+    "pages": 89,
+    "size": [
+      960,
+      540
+    ],
+    "sha256": "ea8a1676af219c46302cf441867a59487b7ef64b069a3c5faef71ffe6c98bfcd",
+    "output": "07-adrianco-History-of-Chaos-v05a.pptx"
+  },
+  {
+    "id": "08",
+    "name": "adrianco/Trajectory_Conf_Keynote.pptx",
+    "pages": 88,
+    "size": [
+      960,
+      540
+    ],
+    "sha256": "6abe367faaf98ad6d47f6865d7cee5044b3601fc2cf61687488513a500c1b2c7",
+    "output": "08-adrianco-Trajectory-Conf-Keynote.pptx"
+  },
+  {
+    "id": "09",
+    "name": "csun-2018/A11Y Matters - Effective UX Design Includes Accessibility.pptx",
+    "pages": 41,
+    "size": [
+      1280,
+      720
+    ],
+    "sha256": "cd037d9339df0a1be75dffff3b231884d52ba51d7240dbd3040ab1ed8bd3ca0b",
+    "output": "09-csun-2018-A11Y-Matters-Effective-UX-Design-Includes-Accessibility.pptx"
+  },
+  {
+    "id": "10",
+    "name": "csun-2018/Accessibility Heuristics - A practical framework for evaluating designs for accessibility.pptx",
+    "pages": 49,
+    "size": [
+      960,
+      540
+    ],
+    "sha256": "7314fcc492dcf98fc12ea0031623cb5ed15276fb13fa4177598673b62b8c7a15",
+    "output": "10-csun-2018-Accessibility-Heuristics-A-practical-framework-for-evalu.pptx"
+  },
+  {
+    "id": "11",
+    "name": "csun-2018/Accessibility at eBay - An Enterprise Success Story.pptx",
+    "pages": 23,
+    "size": [
+      1280,
+      720
+    ],
+    "sha256": "fa593ccb64e1df0b2f0af5a57393698970dc44cdf5b58d37eb4c81883dc30654",
+    "output": "11-csun-2018-Accessibility-at-eBay-An-Enterprise-Success-Story.pptx"
+  },
+  {
+    "id": "12",
+    "name": "csun-2018/Accessibility in Windows 10.pptx",
+    "pages": 30,
+    "size": [
+      1306,
+      734
+    ],
+    "sha256": "99d0794e4fd6b733c99c4bd245f4f0b81c838f7e2f8e96d95b19f023e8474c5d",
+    "output": "12-csun-2018-Accessibility-in-Windows-10.pptx"
+  },
+  {
+    "id": "13",
+    "name": "csun-2018/An Overview of Today’s Most Challenging Accessibility Obstacles.pptx",
+    "pages": 35,
+    "size": [
+      1280,
+      720
+    ],
+    "sha256": "aee1b45140add0b470a2bb7618dfba4fe92e93864a6272613f0eb5d2f02d35a0",
+    "output": "13-csun-2018-An-Overview-of-Today-s-Most-Challenging-Accessibility-Ob.pptx"
+  },
+  {
+    "id": "14",
+    "name": "csun-2018/Cognitive Abilities - An ICT Accessibility Conundrum.pptx",
+    "pages": 44,
+    "size": [
+      1280,
+      720
+    ],
+    "sha256": "e56d614440e63fa1801c3043982319e8854b90a196bb4d68091cd3a99da0afd8",
+    "output": "14-csun-2018-Cognitive-Abilities-An-ICT-Accessibility-Conundrum.pptx"
+  },
+  {
+    "id": "15",
+    "name": "csun-2018/Create More Inclusive Classrooms with Microsoft 365 Education.pptx",
+    "pages": 23,
+    "size": [
+      1280,
+      720
+    ],
+    "sha256": "687365e17405a39a4ade76340d8097a32fc7e1d694a8940365199c5c338b13c7",
+    "output": "15-csun-2018-Create-More-Inclusive-Classrooms-with-Microsoft-365-Educ.pptx"
+  },
+  {
+    "id": "16",
+    "name": "csun-2018/Getting Started with Open Source Accessibility Projects.pptx",
+    "pages": 26,
+    "size": [
+      1280,
+      720
+    ],
+    "sha256": "2d1f1a96107429aba945a8669becca8f0cb03568bd6f9a7de1f6e18d91f491bd",
+    "output": "16-csun-2018-Getting-Started-with-Open-Source-Accessibility-Projects.pptx"
+  },
+  {
+    "id": "17",
+    "name": "csun-2018/Idea Sparks that Ignite a Digital Accessibility Strategy.pptx",
+    "pages": 14,
+    "size": [
+      1280,
+      720
+    ],
+    "sha256": "04b4f3fca7fd65b5ac255cc773014703b8d5dff03dd784a1c0e1acef0bf192b0",
+    "output": "17-csun-2018-Idea-Sparks-that-Ignite-a-Digital-Accessibility-Strategy.pptx"
+  },
+  {
+    "id": "18",
+    "name": "csun-2018/JAWS Wide Open.pptx",
+    "pages": 25,
+    "size": [
+      1280,
+      720
+    ],
+    "sha256": "e6af713865b009b1668f957a7f6ac37f5bcb40b75c6d9f7eff15e48997342184",
+    "output": "18-csun-2018-JAWS-Wide-Open.pptx"
+  },
+  {
+    "id": "19",
+    "name": "csun-2018/Mastering the Art of Digital Accessibility Requirements.pptx",
+    "pages": 33,
+    "size": [
+      1280,
+      720
+    ],
+    "sha256": "1d6bd0a6e7544f0ac341b396d4905e513efdc8a95788b6b297d6c18786bcfd34",
+    "output": "19-csun-2018-Mastering-the-Art-of-Digital-Accessibility-Requirements.pptx"
+  },
+  {
+    "id": "20",
+    "name": "csun-2018/Ready for Take-Off! Designing ACAA Compliant Self-Service Kiosks.pptx",
+    "pages": 22,
+    "size": [
+      1280,
+      720
+    ],
+    "sha256": "f29f9c7df89de68f2329466b62fc12789723829459df1e5c64e1726f3feadfaf",
+    "output": "20-csun-2018-Ready-for-Take-Off-Designing-ACAA-Compliant-Self-Service.pptx"
+  },
+  {
+    "id": "21",
+    "name": "csun-2018/To Design Inclusive Experiences, Build an Ecosystem Not a Framework.pptx",
+    "pages": 35,
+    "size": [
+      1280,
+      720
+    ],
+    "sha256": "b82879ece18277d10d860841de4227e11c053d4865f2a623543950cebaee8cf0",
+    "output": "21-csun-2018-To-Design-Inclusive-Experiences-Build-an-Ecosystem-Not-a.pptx"
+  },
+  {
+    "id": "22",
+    "name": "csun-2018/Well Designed Forms from Paper to Web.pptx",
+    "pages": 44,
+    "size": [
+      1280,
+      720
+    ],
+    "sha256": "f4265374a15eeaadede542bb65285bb732a3727c1c12227a4cf55acd3cb7ccd5",
+    "output": "22-csun-2018-Well-Designed-Forms-from-Paper-to-Web.pptx"
+  },
+  {
+    "id": "23",
+    "name": "csun-2018/When Focus Matters - Designing for Changes in Content versus Context.pptx",
+    "pages": 35,
+    "size": [
+      960,
+      720
+    ],
+    "sha256": "29b2df559e7fa3dcc63a0fa284e7fc71c97e7fce617ff0977184454948839232",
+    "output": "23-csun-2018-When-Focus-Matters-Designing-for-Changes-in-Content-vers.pptx"
+  },
+  {
+    "id": "24",
+    "name": "dotnet-conf-2024/Build Your First GitHub Copilot Extension.pptx",
+    "pages": 8,
+    "size": [
+      1280,
+      720
+    ],
+    "sha256": "df6ee29be3848d5b89cc8042f971b029c0835ee14bf9e79659d330eb0c68f47a",
+    "output": "24-dotnet-conf-2024-Build-Your-First-GitHub-Copilot-Extension.pptx"
+  },
+  {
+    "id": "25",
+    "name": "dotnet-conf-2024/Building Modular Applications with ASP.NET Core & ABP.pptx",
+    "pages": 17,
+    "size": [
+      1280,
+      720
+    ],
+    "sha256": "bc73ffe83861e769d337360488b9a9894032b445ead88b25a8ed38cf1d1aa69e",
+    "output": "25-dotnet-conf-2024-Building-Modular-Applications-with-ASP-NET-Core-A.pptx"
+  },
+  {
+    "id": "26",
+    "name": "dotnet-conf-2024/Building Rich Web Applications with Blazor Server and MudBlazor.pptx",
+    "pages": 36,
+    "size": [
+      1280,
+      720
+    ],
+    "sha256": "6443cd4e865dbfe87a17ac718a62a08deb0ecfb49c23ffe5d361fd3af7a73cf7",
+    "output": "26-dotnet-conf-2024-Building-Rich-Web-Applications-with-Blazor-Server.pptx"
+  },
+  {
+    "id": "27",
+    "name": "dotnet-conf-2024/BuildingNETAppsAcrossCloudswithAspire.pptx",
+    "pages": 9,
+    "size": [
+      1280,
+      720
+    ],
+    "sha256": "f289cb25976f3b94a9dedf08c255d447c9dec8287b65b3cd29877b344fc34c1a",
+    "output": "27-dotnet-conf-2024-BuildingNETAppsAcrossCloudswithAspire.pptx"
+  },
+  {
+    "id": "28",
+    "name": "dotnet-conf-2024/Empowering WPF Developers.pptx",
+    "pages": 16,
+    "size": [
+      1280,
+      720
+    ],
+    "sha256": "21a705fe62fbeb7424bcbd3d0d82f8369040c5d7bcd1afbfbd08f11cda285765",
+    "output": "28-dotnet-conf-2024-Empowering-WPF-Developers.pptx"
+  },
+  {
+    "id": "29",
+    "name": "dotnet-conf-2024/ExtendingASPDOTNETCoreOpenAPI.pptx",
+    "pages": 77,
+    "size": [
+      1280,
+      720
+    ],
+    "sha256": "8f0f204070c621da4ed1faf8de0dc11444208fffc948c9442f2272d8c3520d88",
+    "output": "29-dotnet-conf-2024-ExtendingASPDOTNETCoreOpenAPI.pptx"
+  },
+  {
+    "id": "30",
+    "name": "dotnet-conf-2024/Getting Started with OpenTelemetry in .NET.pptx",
+    "pages": 22,
+    "size": [
+      1280,
+      720
+    ],
+    "sha256": "f6c77e189864c331d0722677edad9654fee604e617c27bf2469bb81962407227",
+    "output": "30-dotnet-conf-2024-Getting-Started-with-OpenTelemetry-in-NET.pptx"
+  },
+  {
+    "id": "31",
+    "name": "dotnet-conf-2024/GitHubCopilot dotnet conf.pptx",
+    "pages": 14,
+    "size": [
+      1280,
+      720
+    ],
+    "sha256": "049ead12eefabb7d40288d7f14e9d4b73e2968e2498b2e7a0cf662e8100db711",
+    "output": "31-dotnet-conf-2024-GitHubCopilot-dotnet-conf.pptx"
+  },
+  {
+    "id": "32",
+    "name": "dotnet-conf-2024/MVVM Building Blocks for WinUI and WPF Development.pptx",
+    "pages": 19,
+    "size": [
+      1280,
+      720
+    ],
+    "sha256": "ae7aaca57aee68dea98da4f0cc0de8ece427e6c1ccb8e8f79128fc6a5449b3ad",
+    "output": "32-dotnet-conf-2024-MVVM-Building-Blocks-for-WinUI-and-WPF-Developmen.pptx"
+  },
+  {
+    "id": "33",
+    "name": "dotnet-conf-2024/Modernize Your Monolith with EventStorming.pptx",
+    "pages": 35,
+    "size": [
+      1280,
+      720
+    ],
+    "sha256": "dbc9ee6a9869e858ec4af7f1b0f19f4895fe4bc10e9b571e756fa876ee57f2fc",
+    "output": "33-dotnet-conf-2024-Modernize-Your-Monolith-with-EventStorming.pptx"
+  },
+  {
+    "id": "34",
+    "name": "dotnet-conf-2024/Releasing HybridCache into the Wild with Umbraco.pptx",
+    "pages": 29,
+    "size": [
+      1280,
+      720
+    ],
+    "sha256": "3c49362d2aa774fcaf72ea5f2c5c7aff52a64510898226ef29fa5803c7b9d212",
+    "output": "34-dotnet-conf-2024-Releasing-HybridCache-into-the-Wild-with-Umbraco.pptx"
+  },
+  {
+    "id": "35",
+    "name": "dotnet-conf-2024/The Force is Strong in LLMs.pptx",
+    "pages": 22,
+    "size": [
+      1280,
+      720
+    ],
+    "sha256": "a30cdf9dca5ff2f92cfab6bb45b3e72c99159508946d11bc66ac84dbae78cc42",
+    "output": "35-dotnet-conf-2024-The-Force-is-Strong-in-LLMs.pptx"
+  },
+  {
+    "id": "36",
+    "name": "dotnet-conf-2024/What's new in .NET Aspire - dotNetConf 2024.pptx",
+    "pages": 37,
+    "size": [
+      1280,
+      720
+    ],
+    "sha256": "cafebb546b98a4b70cc0fe14aed9e632dfb76e91b84410b0c41cf11611f10be5",
+    "output": "36-dotnet-conf-2024-What-s-new-in-NET-Aspire-dotNetConf-2024.pptx"
+  },
+  {
+    "id": "37",
+    "name": "dotnet-conf-2024/What's new in ASP.NET Core & Blazor in .NET 9.pptx",
+    "pages": 22,
+    "size": [
+      1280,
+      720
+    ],
+    "sha256": "25ef0bcc421d2783953534ef735c8c1c8861da4595332fc446a1ee38eeff488e",
+    "output": "37-dotnet-conf-2024-What-s-new-in-ASP-NET-Core-Blazor-in-NET-9.pptx"
+  },
+  {
+    "id": "38",
+    "name": "dotnet-conf-2024/What’s New for Oracle Database in .NET 9 and EF Core 9.pptx",
+    "pages": 19,
+    "size": [
+      1280,
+      720
+    ],
+    "sha256": "23e4c5f3b2a5034c36ea6ff2ea0784e34d7cd84de7941d01319dabfdbda5cd61",
+    "output": "38-dotnet-conf-2024-What-s-New-for-Oracle-Database-in-NET-9-and-EF-Co.pptx"
+  },
+  {
+    "id": "39",
+    "name": "dotnet-conf-2024/WildernessLabsMeadowIoTattheEdge.pptx",
+    "pages": 18,
+    "size": [
+      1280,
+      720
+    ],
+    "sha256": "edafc948b2ba33eb7f8a95d8ea78ae969a5b01f0c1c9dcaa310e855a2e694128",
+    "output": "39-dotnet-conf-2024-WildernessLabsMeadowIoTattheEdge.pptx"
+  },
+  {
+    "id": "40",
+    "name": "dotnet-conf-2024/dotnet conf 2024 Keynote.pptx",
+    "pages": 60,
+    "size": [
+      1280,
+      720
+    ],
+    "sha256": "ee5920193937d1dd72c07127a399da7ed305c6652e332b5a9ee0640a61e04e1a",
+    "output": "40-dotnet-conf-2024-dotnet-conf-2024-Keynote.pptx"
+  },
+  {
+    "id": "41",
+    "name": "kubecon-europe-2019/keynote-stitching-things-together-dan-kohn-executive-director-cloud-native-computing-foundation.pptx",
+    "pages": 80,
+    "size": [
+      960,
+      540
+    ],
+    "sha256": "2bc21ce6005ce43bb00932a4d1f899e7e33d1b879a13edfb6d41f98c25722fdc",
+    "output": "41-kubecon-europe-2019-keynote-stitching-things-together-dan-kohn-exe.pptx"
+  },
+  {
+    "id": "42",
+    "name": "kubecon-hong-kong-2024/cl-lightning-talk-use-keycloak-to-build-an-authentication-system-for-cloud-native-application-cl-cong-shu-xi-zhi-keycloak-chang-zhi-cha-mo-duo-xu-ni-yiting-jiang-daocloud.pptx",
+    "pages": 12,
+    "size": [
+      1280,
+      720
+    ],
+    "sha256": "8349f90ee9db0cc30d539248598da798c1c0be8914542f60cf0ef354edc951f7",
+    "output": "42-kubecon-hong-kong-2024-cl-lightning-talk-use-keycloak-to-build-an.pptx"
+  },
+  {
+    "id": "43",
+    "name": "kubecon-hong-kong-2024/detecting-and-overcoming-gpu-failures-during-ml-training-nanomlxiao-zhen-hui-xiao-regpudun-ganeshkumar-ashokavardhanan-microsoft-sarah-belghiti-wayve.pptx",
+    "pages": 33,
+    "size": [
+      960,
+      540
+    ],
+    "sha256": "9b3ca9baa529791877ac80010421fe5d38e273a21d6499fdce997ecd7d8f42f8",
+    "output": "43-kubecon-hong-kong-2024-detecting-and-overcoming-gpu-failures-durin.pptx"
+  },
+  {
+    "id": "44",
+    "name": "kubecon-hong-kong-2024/enhancing-application-delivery-with-kubevela-introducing-the-new-cuex-feature-chuan-hui-kubevelazhi-daeptao-zha-cuex-xia-fog-dong-bentoml.pptx",
+    "pages": 23,
+    "size": [
+      1280,
+      720
+    ],
+    "sha256": "8bf16a1ce4bcc4ea4e06083998a7c160fe6629b427f00ff48cde71ad06ba8f0c",
+    "output": "44-kubecon-hong-kong-2024-enhancing-application-delivery-with-kubevel.pptx"
+  },
+  {
+    "id": "45",
+    "name": "kubecon-hong-kong-2024/enhancing-security-and-software-supply-chain-recent-and-upcoming-features-in-harbor-rechi-chi-daepharbor-zha-re-zha-xia-stone-zhang-broadcom.pptx",
+    "pages": 12,
+    "size": [
+      1280,
+      720
+    ],
+    "sha256": "f2b5c69a6102f5067cee0b0541b48edf88bf7589b8296ace0f9076d5ac087975",
+    "output": "45-kubecon-hong-kong-2024-enhancing-security-and-software-supply-chai.pptx"
+  },
+  {
+    "id": "46",
+    "name": "kubecon-hong-kong-2024/how-fast-can-your-model-composition-run-in-serverless-inference-zha-nfyuan-nano-jlia-ai-chan-dyags-fog-dong-bentoml-wenbo-qi-ant-group.pptx",
+    "pages": 26,
+    "size": [
+      1280,
+      720
+    ],
+    "sha256": "3407c25a655fce30ddb713865c9f3e60ddb64f639ff63e52499b69d1cd7701f5",
+    "output": "46-kubecon-hong-kong-2024-how-fast-can-your-model-composition-run-in.pptx"
+  },
+  {
+    "id": "47",
+    "name": "kubecon-hong-kong-2024/kubeedge-deepdive-extending-kubernetes-to-the-edge-with-real-world-industry-use-case-kubeedgecheng-daepkubernetesyi-sui-daelsjiong-kang-chan-zhi-yue-bao-huawei-cloud-computing-technology-co-ltd-hongbing-zhang-daocloud.pptx",
+    "pages": 36,
+    "size": [
+      1280,
+      720
+    ],
+    "sha256": "40b14eced72aa59e697b4725b629f38a73127972db478b7796ee7143aad8330a",
+    "output": "47-kubecon-hong-kong-2024-kubeedge-deepdive-extending-kubernetes-to-t.pptx"
+  },
+  {
+    "id": "48",
+    "name": "kubecon-hong-kong-2024/security-threat-model-analysis-and-protection-practice-in-edge-computing-scenarios-yi-sui-dou-zhao-pencezha-mao-nfrehuan-yue-bao-huawei-huan-wei-harmonycloud.pptx",
+    "pages": 27,
+    "size": [
+      1280,
+      720
+    ],
+    "sha256": "855a678f8a2964ab52d3b1c909d42f219ecf8c4c6026e2d6cc540919e275f7da",
+    "output": "48-kubecon-hong-kong-2024-security-threat-model-analysis-and-protecti.pptx"
+  },
+  {
+    "id": "49",
+    "name": "kubecon-hong-kong-2024/simplify-ai-infrastructure-with-kubernetes-operators-zhi-kubernetes-operatorshu-ai27dya-shi-ganeshkumar-ashokavardhanan-microsoft-tariq-ibrahim-us-nvidia.pptx",
+    "pages": 44,
+    "size": [
+      1280,
+      720
+    ],
+    "sha256": "97104fa7b21856773c9076c5889ea09cb7b123b066fc093f87e30ec2b66c8698",
+    "output": "49-kubecon-hong-kong-2024-simplify-ai-infrastructure-with-kubernetes.pptx"
+  },
+  {
+    "id": "50",
+    "name": "kubecon-hong-kong-2024/tackling-operational-time-to-market-decelerators-in-aiml-projects-xia-jtu-ju-zha-ai-ji-hui-pencefu-j-adrian-matei-andreea-munteanu-canonical.pptx",
+    "pages": 19,
+    "size": [
+      960,
+      540
+    ],
+    "sha256": "6521aee358a9df7264299e6e343f9f5487a749a37a253a9e1cd31ac6f9dda752",
+    "output": "50-kubecon-hong-kong-2024-tackling-operational-time-to-market-deceler.pptx"
+  }
+]

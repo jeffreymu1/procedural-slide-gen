@@ -1,0 +1,29 @@
+{
+  "pages": [
+    {
+      "page": 1,
+      "issues": [],
+      "fixes": []
+    },
+    {
+      "page": 2,
+      "issues": [
+        "The headline says the prediction stays visible, but the pale gray line and “Your prediction” label nearly disappear against the grid at presentation size. The caption identifies 87% and 55% by color far below the two points, leaving the viewer to find the example’s key comparison.",
+        "The closing question asks whether seeing the gap helps memory. Page 3 compares predicting before the reveal with simply studying the chart. The study did not isolate the effect of showing the gap to people who had already predicted."
+      ],
+      "fixes": [
+        "Make the predicted line and its label easy to distinguish from the grid. Identify the example prediction and actual share beside the over-$75,000 endpoints so the gap is clear there. Keep the axes, scale and two existing lines registered with page 1.",
+        "Connect the example to the actual memory question by naming the two experiences being compared, predicting before seeing the completed chart and studying the completed chart alone. Leave the outcome for page 3."
+      ]
+    },
+    {
+      "page": 3,
+      "issues": [
+        "“Predict only” and “Predict and get feedback” are difficult to distinguish after page 2. Seeing the actual values beside a prediction already looks like feedback. Viewers cannot tell which estimate belongs to the interaction they just saw."
+      ],
+      "fixes": [
+        "Link the page 2 overlay to the 2.30 pp result and make clear that all three prediction groups saw it. Identify the extra feedback in the 3.54 pp condition as written information about prediction accuracy. Preserve the common baseline, proportional lengths, percentage-point units and qualification that no method clearly outperformed the others."
+      ]
+    }
+  ]
+}

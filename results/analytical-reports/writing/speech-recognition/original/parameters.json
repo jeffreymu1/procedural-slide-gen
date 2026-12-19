@@ -1,0 +1,135 @@
+{
+  "pages": [
+    {
+      "slide": "reading",
+      "args": {
+        "title": "Racial disparities in speech recognition",
+        "context": "Researchers matched 2,141 pairs of interview clips from 73 Black and 42 White speakers by age, gender and clip length.\n\nWord error rate counts words added, missed or replaced per 100 words in a human transcript.",
+        "interpretation": "The five systems averaged 16 more errors per 100 words for Black speakers than for White speakers.",
+        "figure": {
+          "visual": "cross_tab",
+          "args": {
+            "rows": [
+              "Overall",
+              "Men",
+              "Women"
+            ],
+            "columns": [
+              "Black speakers",
+              "White speakers"
+            ],
+            "observations": [
+              [
+                35,
+                19
+              ],
+              [
+                41,
+                21
+              ],
+              [
+                30,
+                17
+              ]
+            ],
+            "unit": "%"
+          }
+        },
+        "credit": "Koenecke et al., PNAS (2020), Fig. 1 and Results"
+      }
+    },
+    {
+      "slide": "exhibit",
+      "args": {
+        "title": "All five systems made more errors for Black speakers",
+        "setup": "Microsoft had the lowest error rates for both groups and the smallest gap between them.",
+        "figure": {
+          "visual": "estimates",
+          "args": {
+            "groups": [
+              "Apple    ○ 23.1%",
+              "IBM    ○ 20.1%",
+              "Amazon    ○ 16.3%",
+              "Google    ○ 18.6%",
+              "Microsoft    ○ 15.0%"
+            ],
+            "values": [
+              44.9,
+              38.4,
+              31.4,
+              31.3,
+              27.4
+            ],
+            "measure": "Word error rate on interview clips     ○ White speakers      ● Black speakers",
+            "unit": "%",
+            "limits": [
+              0,
+              50
+            ],
+            "width": 1152,
+            "height": 490,
+            "reference": [
+              23.1,
+              20.1,
+              16.3,
+              18.6,
+              15.0
+            ],
+            "notes": [
+              "",
+              "",
+              "",
+              "",
+              "12.4 more errors per 100 words"
+            ],
+            "focus": "Microsoft    ○ 15.0%"
+          }
+        },
+        "credit": "Koenecke et al., PNAS (2020), Fig. 1"
+      }
+    },
+    {
+      "slide": "finding",
+      "args": {
+        "result": "The gap persisted for identical phrases",
+        "interpretation": "Researchers matched 206 utterances by wording, gender and approximate age. Word choice alone cannot explain the gap. The authors suggest that the way systems process speech sounds also matters.",
+        "qualification": "Black speakers came from the eastern US and White speakers from California, so regional differences could also play a role.",
+        "figure": {
+          "visual": "estimates",
+          "args": {
+            "groups": [
+              "Apple",
+              "IBM",
+              "Amazon",
+              "Google",
+              "Microsoft"
+            ],
+            "values": [
+              28,
+              21,
+              18,
+              17,
+              13
+            ],
+            "reference": [
+              12,
+              10,
+              8,
+              11,
+              7
+            ],
+            "mode": "difference",
+            "measure": "Errors per 100 words on matched phrases\nBlack speakers minus White speakers",
+            "width": 650,
+            "height": 510,
+            "limits": [
+              0,
+              20
+            ]
+          }
+        },
+        "credit": "Koenecke et al., PNAS (2020), Table 2"
+      }
+    }
+  ]
+}

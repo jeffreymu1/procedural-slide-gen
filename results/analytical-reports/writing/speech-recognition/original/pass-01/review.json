@@ -1,0 +1,31 @@
+{
+  "pages": [
+    {
+      "page": 1,
+      "issues": [
+        "The opening gives the matching procedure and the definition of word error rate, but leaves the finding entirely to the heatmap. The bold definition and the dark 41% cell draw more attention than the overall 35% versus 19% comparison. That comparison motivates asking whether the disparity holds for each system on page 2."
+      ],
+      "fixes": [
+        "Give the overall pair a short, nearby interpretation in terms of the extra transcription errors per 100 words across the five systems. Retain the definition and both gender rows so viewers can see how the pattern varies."
+      ]
+    },
+    {
+      "page": 2,
+      "issues": [
+        "The two zero baselines are nearly 600 pixels apart. The aligned rows make it easy to rank systems within each group, but comparing the groups for a given system requires looking across a second set of names and mentally comparing two lengths. The final sentence does this work only for Microsoft."
+      ],
+      "fixes": [
+        "Make the two rates for each system directly comparable at the same location on a common scale. Keep both group identities and the exact labels visible, including Amazon's 31.4% and Google's 31.3%. Connect the Microsoft observation to its 27.4% and 15.0% marks."
+      ]
+    },
+    {
+      "page": 3,
+      "issues": [
+        "The chart switches from two absolute rates on page 2 to one difference per system. “Extra errors per 100 words for Black speakers” leaves the comparison group implicit. The only mention of White speakers on this page is in the regional caveat, so the reader must infer the reference for +16 and the other values."
+      ],
+      "fixes": [
+        "Identify White speakers as the reference directly in the chart description and connect the differences to the matched phrases. Preserve the system order, the equal +6 values for Google and Microsoft, and the distinction between the observed gap, the authors’ suggested explanation and the regional limitation."
+      ]
+    }
+  ]
+}

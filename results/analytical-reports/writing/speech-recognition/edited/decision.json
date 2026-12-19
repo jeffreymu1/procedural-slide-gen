@@ -1,0 +1,96 @@
+{
+  "status": "accepted",
+  "comparison": {
+    "instruction": "Make it immediately apparent whether the systems that perform better overall are also the ones with smaller racial disparities.",
+    "fingerprint": "f048d1654a8b5b69dfa3183f4976551ac3c3245dbd31f4d8b77aecfa6b6fa77f",
+    "pages": [
+      {
+        "page": 1,
+        "required": true,
+        "call_changed": true,
+        "bounds": [
+          53,
+          59,
+          1219,
+          626
+        ],
+        "figure_bounds": [
+          680,
+          179,
+          1219,
+          593
+        ],
+        "issue": ""
+      },
+      {
+        "page": 2,
+        "required": true,
+        "call_changed": true,
+        "bounds": [
+          64,
+          29,
+          1199,
+          637
+        ],
+        "figure_bounds": [
+          203,
+          197,
+          1025,
+          634
+        ],
+        "issue": ""
+      },
+      {
+        "page": 3,
+        "required": true,
+        "call_changed": true,
+        "bounds": [
+          53,
+          74,
+          1218,
+          603
+        ],
+        "figure_bounds": [
+          213,
+          149,
+          702,
+          603
+        ],
+        "issue": ""
+      }
+    ],
+    "status": "unreviewed"
+  },
+  "review": {
+    "fingerprint": "f048d1654a8b5b69dfa3183f4976551ac3c3245dbd31f4d8b77aecfa6b6fa77f",
+    "original_assessment": "The matched clips establish the demographic differences. Paired dots then show all five systems, and identical phrases test the role of word choice. The White rates sit far from their dots, and only Microsoft’s interview gap is labeled directly.",
+    "pages": [
+      {
+        "page": 1,
+        "satisfied": true,
+        "evidence": "The heatmap now orders systems by their equally weighted mean and puts the racial gap beside it. Microsoft has both minima at 21.2 and 12.4 errors per 100 words.",
+        "original_clear": true,
+        "edited_clear": true,
+        "clarity": "The original explains matching and labels each gender row. The edit moves gender rates to readable prose and defines the mean and subtraction beside the cells."
+      },
+      {
+        "page": 2,
+        "satisfied": true,
+        "evidence": "Aligned bars highlight the exception. Amazon beats Google on mean errors (23.8 vs. 25.0) but has the wider gap (15.1 vs. 12.7).",
+        "original_clear": true,
+        "edited_clear": true,
+        "clarity": "The original key distinguishes speaker groups despite the distant White rates. Both edited panels name the measure and use matching row positions with clear end labels."
+      },
+      {
+        "page": 3,
+        "satisfied": true,
+        "evidence": "The matched-phrase chart now pairs means with gaps. Outlines show Microsoft and Google tying at 6 despite means of 10 and 14.",
+        "original_clear": true,
+        "edited_clear": true,
+        "clarity": "Both versions explain the 206 matched utterances and the regional limitation. The edited headers identify the units and which group is subtracted."
+      }
+    ],
+    "sequence_satisfied": true,
+    "rationale": "The same system order across the edit reveals the general pattern, the Amazon–Google reversal and the matched-phrase tie. The opening and second page repeat some numbers, but the aligned bars make the exception easier to see."
+  }
+}

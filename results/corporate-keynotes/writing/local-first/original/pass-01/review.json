@@ -1,0 +1,27 @@
+{
+  "pages": [
+    {
+      "page": 1,
+      "issues": [],
+      "fixes": []
+    },
+    {
+      "page": 2,
+      "issues": [
+        "The blue outline on Device 1 encloses only “Open,” a status shared by both tasks. It makes the addition look like a status change, whereas the outline around “✓ Done” on Device 2 correctly singles out the changed status. The strongest blue areas are the two identical “Keep only this copy” controls, which draw attention away from the edits at risk."
+      ],
+      "fixes": [
+        "Emphasize the whole new “Buy milk” entry on Device 1 and the changed completion status on Device 2. Keep the shared “Water plants” rows aligned and give the hypothetical choices less weight so viewers can first see what each device contributed."
+      ]
+    },
+    {
+      "page": 3,
+      "issues": [
+        "The source diagram accurately shows both edits surviving, but the blue arrows emphasize only the exchange. To verify the outcome in the prose, viewers must relocate page 2’s side-by-side copies in the middle column, then search small, uniformly styled code blocks for the change to “done: true” above and the added “Buy milk” record below."
+      ],
+      "fixes": [
+        "Identify the middle states as the offline copies from page 2. Attach readable emphasis to the specific edit each device receives in the right-hand states so viewers can see why the lists now match. Preserve the two device paths, the exchange directions and the original task values."
+      ]
+    }
+  ]
+}

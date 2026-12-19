@@ -1,0 +1,96 @@
+{
+  "status": "accepted",
+  "comparison": {
+    "instruction": "Make the solution visually emerge from the act of manipulating the objects, so that the audience experiences the cognitive benefit themselves.",
+    "fingerprint": "34435097c85904a8213a67b194d9f5b69a1c5d794b015429eb9e2159422349f0",
+    "pages": [
+      {
+        "page": 1,
+        "required": true,
+        "call_changed": true,
+        "bounds": [
+          81,
+          93,
+          1846,
+          957
+        ],
+        "figure_bounds": [
+          81,
+          93,
+          1107,
+          957
+        ],
+        "issue": ""
+      },
+      {
+        "page": 2,
+        "required": true,
+        "call_changed": true,
+        "bounds": [
+          61,
+          51,
+          1846,
+          1007
+        ],
+        "figure_bounds": [
+          183,
+          179,
+          1846,
+          858
+        ],
+        "issue": ""
+      },
+      {
+        "page": 3,
+        "required": true,
+        "call_changed": true,
+        "bounds": [
+          65,
+          52,
+          1882,
+          1065
+        ],
+        "figure_bounds": [
+          319,
+          278,
+          1846,
+          856
+        ],
+        "issue": ""
+      }
+    ],
+    "status": "unreviewed"
+  },
+  "review": {
+    "fingerprint": "34435097c85904a8213a67b194d9f5b69a1c5d794b015429eb9e2159422349f0",
+    "original_assessment": "The original poses a real alignment problem, shows the proposed wall maneuver and distinguishes checking from dropping. It gives away the return count in the middle and then repeats it in an abstract table.",
+    "pages": [
+      {
+        "page": 1,
+        "satisfied": true,
+        "evidence": "The second board now shows the same bar shifted to the right wall. The gap stays fixed and the return distance remains open for the viewer to work out.",
+        "original_clear": true,
+        "edited_clear": true,
+        "clarity": "Both versions explain the drop and point to the gap. The edit specifies which board to judge and identifies checking aim as the researchers’ interpretation."
+      },
+      {
+        "page": 2,
+        "satisfied": true,
+        "evidence": "The completed maneuver becomes a task. A red square marks the wall at zero and the viewer can tap left along the ten squares to reach the open one before seeing the answer.",
+        "original_clear": true,
+        "edited_clear": true,
+        "clarity": "The original arrows and caption explain the detour. The edit connects each tap to one column, with a clear starting point and a single hollow target."
+      },
+      {
+        "page": 3,
+        "satisfied": true,
+        "evidence": "The same row now shows counts from zero through three, ending at the red outline. The board beside it shows the bar back over that gap, confirming the viewer’s count.",
+        "original_clear": true,
+        "edited_clear": true,
+        "clarity": "The original table distinguishes column and tap count. The edit places counts directly under the squares and ties checking alignment to the definition of epistemic action."
+      }
+    ],
+    "sequence_satisfied": true,
+    "rationale": "The viewer first judges a long drop by eye, then uses the wall and a finger to check it. The answer appears after the exercise, making the advantage of counting concrete."
+  }
+}

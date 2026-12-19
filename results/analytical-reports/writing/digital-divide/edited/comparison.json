@@ -1,0 +1,61 @@
+{
+  "instruction": "Make the comparison emphasize how much rural internet adoption would need to increase to reach urban levels in each income group.",
+  "fingerprint": "ec04906a237fb5655c5bc000deb0c6e0cee7344d70997fdacd4991c02dd1b153",
+  "pages": [
+    {
+      "page": 1,
+      "required": true,
+      "call_changed": true,
+      "bounds": [
+        53,
+        111,
+        1190,
+        595
+      ],
+      "figure_bounds": [
+        654,
+        122,
+        1091,
+        595
+      ],
+      "issue": ""
+    },
+    {
+      "page": 2,
+      "required": true,
+      "call_changed": true,
+      "bounds": [
+        64,
+        35,
+        1181,
+        634
+      ],
+      "figure_bounds": [
+        351,
+        198,
+        834,
+        634
+      ],
+      "issue": ""
+    },
+    {
+      "page": 3,
+      "required": true,
+      "call_changed": true,
+      "bounds": [
+        53,
+        99,
+        1217,
+        569
+      ],
+      "figure_bounds": [
+        214,
+        185,
+        631,
+        567
+      ],
+      "issue": ""
+    }
+  ],
+  "status": "unreviewed"
+}

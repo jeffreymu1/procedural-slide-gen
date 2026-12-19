@@ -1,0 +1,420 @@
+[
+  {
+    "id": "01",
+    "name": "bath-2023/dr_anna_roberts_-_identity_formation_in_the_gig_economy.pptx",
+    "pages": 14,
+    "size": [
+      1280,
+      720
+    ],
+    "sha256": "b4d2d83d68ac7ecec51a43eb2837fd12f028b5446a1be51f80215e7f6166838d",
+    "output": "01-bath-2023-dr-anna-roberts-identity-formation-in-the-gig-economy.pptx"
+  },
+  {
+    "id": "02",
+    "name": "bath-2023/dr_elvan_gokalp_-_ai_in_healthcare.pptx",
+    "pages": 12,
+    "size": [
+      960,
+      720
+    ],
+    "sha256": "70fac57a5b307856b7fe1a69ab4cb3dc0158e4a5cfb22e5bd81bcab36a587067",
+    "output": "02-bath-2023-dr-elvan-gokalp-ai-in-healthcare.pptx"
+  },
+  {
+    "id": "03",
+    "name": "bath-2023/dr_james_roscow_-_microstructural_engineering_of_ferroelectrics_composites_for_transducer_applications.pptx",
+    "pages": 15,
+    "size": [
+      1280,
+      720
+    ],
+    "sha256": "2fddc69023e07f5465d470d53d82019599a79a7c7052a789b375567e6124c824",
+    "output": "03-bath-2023-dr-james-roscow-microstructural-engineering-of-ferroelec.pptx"
+  },
+  {
+    "id": "04",
+    "name": "bath-2023/dr_jordan_tchilingiran_-_understanding_knowledge_challenges.pptx",
+    "pages": 12,
+    "size": [
+      1280,
+      720
+    ],
+    "sha256": "0dcd959747fd1ed3228563666c92fcc1a804d2633758d3f5e62ff2dfffe06abb",
+    "output": "04-bath-2023-dr-jordan-tchilingiran-understanding-knowledge-challenge.pptx"
+  },
+  {
+    "id": "05",
+    "name": "bath-2023/dr_krisitina_rusimova_-_shining_light_on_single_molecule_dynamics_at_a_surface.pptx",
+    "pages": 37,
+    "size": [
+      960,
+      720
+    ],
+    "sha256": "f4cab528a4fd09ba7729886c67e7e435d2a90813e7b0a8bb22314f3f75754843",
+    "output": "05-bath-2023-dr-krisitina-rusimova-shining-light-on-single-molecule-d.pptx"
+  },
+  {
+    "id": "06",
+    "name": "bath-2023/dr_max_western_-_exercise_snacking_for_healthy_active_ageing.pptx",
+    "pages": 11,
+    "size": [
+      1280,
+      720
+    ],
+    "sha256": "78870af1d405f665c9199a23951d160c5f6f249ff9c5fd34e3ce9f5a1c15605b",
+    "output": "06-bath-2023-dr-max-western-exercise-snacking-for-healthy-active-agei.pptx"
+  },
+  {
+    "id": "07",
+    "name": "bath-2023/dr_olivia_brown_-_understanding_and_predicting_right-wing_extremist_action_using_digital_data.pptx",
+    "pages": 13,
+    "size": [
+      1280,
+      720
+    ],
+    "sha256": "127dbca05b1edadab13936e391409a6b7c7d0d513a6edb64b250de17635ad327",
+    "output": "07-bath-2023-dr-olivia-brown-understanding-and-predicting-right-wing.pptx"
+  },
+  {
+    "id": "08",
+    "name": "bath-2023/dr_sanjay_nagarajan_-_hydrodynamic_cavitation_based_biomass_pre-treatment_for_viable_biorefineries.pptx",
+    "pages": 10,
+    "size": [
+      1280,
+      720
+    ],
+    "sha256": "7496ba335945a45752524552725d3aa438a2ea848702b9a87101d3eb1eaeedae",
+    "output": "08-bath-2023-dr-sanjay-nagarajan-hydrodynamic-cavitation-based-biomas.pptx"
+  },
+  {
+    "id": "09",
+    "name": "bath-2025/dr-friederike-dobbe-on-the-poliics-of-responsibilization.pptx",
+    "pages": 8,
+    "size": [
+      1280,
+      720
+    ],
+    "sha256": "39651016f05f433177d8c13869f0ecc892f9cca01c720fa2136f55615fe4ea52",
+    "output": "09-bath-2025-dr-friederike-dobbe-on-the-poliics-of-responsibilization.pptx"
+  },
+  {
+    "id": "10",
+    "name": "bath-2025/dr-keren-maclennan-creating-sensory-inclusive-spaces-for-autistic-people.pptx",
+    "pages": 11,
+    "size": [
+      1920,
+      1080
+    ],
+    "sha256": "b8a25f833e885f92507eac9f2929f9465363d7b0bb12bf009ef087bc3ef249ee",
+    "output": "10-bath-2025-dr-keren-maclennan-creating-sensory-inclusive-spaces-for.pptx"
+  },
+  {
+    "id": "11",
+    "name": "bath-2025/dr-leen-jabban-prosthetics-and-nerve-interfaces.pptx",
+    "pages": 9,
+    "size": [
+      960,
+      540
+    ],
+    "sha256": "1abc8f26021e0ba98b52f09e3d7b8a6225ff43f7c90ae88e4a70805e3c6a4ccb",
+    "output": "11-bath-2025-dr-leen-jabban-prosthetics-and-nerve-interfaces.pptx"
+  },
+  {
+    "id": "12",
+    "name": "bath-2025/dr-sam-cooper-biogenic-carbon-in-environmental-assessments.pptx",
+    "pages": 12,
+    "size": [
+      1280,
+      720
+    ],
+    "sha256": "6307970c24a13e109872111e687310128c20556462de28a3ac3d2026e2bf2b5c",
+    "output": "12-bath-2025-dr-sam-cooper-biogenic-carbon-in-environmental-assessmen.pptx"
+  },
+  {
+    "id": "13",
+    "name": "csun-2018/A Pilot Study of Computer Auto-Personalization at American Job Centers.pptx",
+    "pages": 31,
+    "size": [
+      960,
+      720
+    ],
+    "sha256": "8bc647d7a0af715c41043aa7a3a4977ab5da32fc8a69a64f3592fd91edc03415",
+    "output": "13-csun-2018-A-Pilot-Study-of-Computer-Auto-Personalization-at-Americ.pptx"
+  },
+  {
+    "id": "14",
+    "name": "csun-2018/Accessibility Trends.pptx",
+    "pages": 21,
+    "size": [
+      1280,
+      720
+    ],
+    "sha256": "c68130b3b82553e9f6ba894a3fdc4cfdb541cecabbfad5fdb9e1f5a4e2df3c4e",
+    "output": "14-csun-2018-Accessibility-Trends.pptx"
+  },
+  {
+    "id": "15",
+    "name": "csun-2018/Exploring Ways to Automate Image Description Production for STEM.pptx",
+    "pages": 62,
+    "size": [
+      1280,
+      720
+    ],
+    "sha256": "c8aada1f85cf05d7fd2679784a592a2f4118c4e43352097882fa9fa738fea098",
+    "output": "15-csun-2018-Exploring-Ways-to-Automate-Image-Description-Production.pptx"
+  },
+  {
+    "id": "16",
+    "name": "csun-2018/In God We Trust, All Others Bring Data (Part Deux) - A review of hard data in the digital accessibility industry and how to collect and analyze that data.pptx",
+    "pages": 25,
+    "size": [
+      1280,
+      720
+    ],
+    "sha256": "e13352f4599f0486525af1d5f2b7e1b8410f96dd1a8e1fbea2c5b5b7dea82c6e",
+    "output": "16-csun-2018-In-God-We-Trust-All-Others-Bring-Data-Part-Deux-A-review.pptx"
+  },
+  {
+    "id": "17",
+    "name": "csun-2018/Native App Automated Testing Tools - The Good.pptx",
+    "pages": 13,
+    "size": [
+      1280,
+      720
+    ],
+    "sha256": "8296d4e9eea66fdd73116c2421265e4fc01f8c68e9d3c815298241d18d5eb94e",
+    "output": "17-csun-2018-Native-App-Automated-Testing-Tools-The-Good.pptx"
+  },
+  {
+    "id": "18",
+    "name": "csun-2018/Sustainable Accessibility - A Fortune 50 Story.pptx",
+    "pages": 19,
+    "size": [
+      1280,
+      720
+    ],
+    "sha256": "6dcbce10e55c9e2765761dd071354186ca25bd68d3aab21744c74a3648898b86",
+    "output": "18-csun-2018-Sustainable-Accessibility-A-Fortune-50-Story.pptx"
+  },
+  {
+    "id": "19",
+    "name": "csun-2018/When Focus Matters - Managing Focus Within Data Tables.pptx",
+    "pages": 59,
+    "size": [
+      960,
+      720
+    ],
+    "sha256": "41673e83e42828fec1329846a232fe754dc57ccbe07b8d67b6a5863f47c020dd",
+    "output": "19-csun-2018-When-Focus-Matters-Managing-Focus-Within-Data-Tables.pptx"
+  },
+  {
+    "id": "20",
+    "name": "dotnet-conf-2024/Navigating Async Challenges in EF Core for Large Data Retrieval.pptx",
+    "pages": 30,
+    "size": [
+      1280,
+      720
+    ],
+    "sha256": "b5d69eab4d843f5fecbf2bac07b83783b6bae5a6c6c545899f85bdcadfe9a4b9",
+    "output": "20-dotnet-conf-2024-Navigating-Async-Challenges-in-EF-Core-for-Large.pptx"
+  },
+  {
+    "id": "21",
+    "name": "jme/JME-PPT-UNSDG-regions-2025-v2.pptx",
+    "pages": 36,
+    "size": [
+      1280,
+      720
+    ],
+    "sha256": "49e6cf006f2390d7f86a5d84ceeaa3bfe92c951b614a196bd50df80ac78d7117",
+    "output": "21-jme-JME-PPT-UNSDG-regions-2025-v2.pptx"
+  },
+  {
+    "id": "22",
+    "name": "mics/Kazakhstan 2024 MICS Statistical Snapshot Adolescents 20251009 EN.pptx.pptx",
+    "pages": 4,
+    "size": [
+      816,
+      1056
+    ],
+    "sha256": "25db4677b3af84c3e9d928141bd47e94a80cd9dcc4ae9a9d20e55d4f0c555e57",
+    "output": "22-mics-Kazakhstan-2024-MICS-Statistical-Snapshot-Adolescents-2025100.pptx"
+  },
+  {
+    "id": "23",
+    "name": "mics/Kazakhstan 2024 MICS Statistical Snapshot Child discipline 20251009 EN.pptx.pptx",
+    "pages": 2,
+    "size": [
+      816,
+      1056
+    ],
+    "sha256": "7173af75a5f3da595a4b12ae15834ddf7e31fbf00c55f40c2e22d4812147a248",
+    "output": "23-mics-Kazakhstan-2024-MICS-Statistical-Snapshot-Child-discipline-20.pptx"
+  },
+  {
+    "id": "24",
+    "name": "mics/Kazakhstan 2024 MICS Statistical Snapshot Child labour 20251009 EN.pptx.pptx",
+    "pages": 2,
+    "size": [
+      816,
+      1056
+    ],
+    "sha256": "57fccc09129028cd44e9bbe364bd5794f7263cefb65e74c89caefb134f6b2ef8",
+    "output": "24-mics-Kazakhstan-2024-MICS-Statistical-Snapshot-Child-labour-202510.pptx"
+  },
+  {
+    "id": "25",
+    "name": "mics/Kazakhstan 2024 MICS Statistical Snapshot Child mortality 20251009.pptx.pptx",
+    "pages": 2,
+    "size": [
+      816,
+      1056
+    ],
+    "sha256": "2f0e2ed3e0dc7aa2cbeff5d8077199d579d78f88523e44aa00cce0f67a289d66",
+    "output": "25-mics-Kazakhstan-2024-MICS-Statistical-Snapshot-Child-mortality-202.pptx"
+  },
+  {
+    "id": "26",
+    "name": "mics/Kazakhstan 2024 MICS Statistical Snapshot Early grade learning and parental involvement 20251009 EN.pptx.pptx",
+    "pages": 4,
+    "size": [
+      816,
+      1056
+    ],
+    "sha256": "2dab0819aa4ce26466fd287a5a9c824601896d863a42b2ffb4770c776f4c99f7",
+    "output": "26-mics-Kazakhstan-2024-MICS-Statistical-Snapshot-Early-grade-learnin.pptx"
+  },
+  {
+    "id": "27",
+    "name": "mics/Kazakhstan 2024 MICS Statistical Snapshot Nutritional status of children 20251009 EN.pptx.pptx",
+    "pages": 3,
+    "size": [
+      816,
+      1056
+    ],
+    "sha256": "24a343bd7fa3d3b698970f0ffc0c1bb10213a8d3215179e99c0577dc2ece7cbe",
+    "output": "27-mics-Kazakhstan-2024-MICS-Statistical-Snapshot-Nutritional-status.pptx"
+  },
+  {
+    "id": "28",
+    "name": "nsduh-2020/2020NSDUHFFRSlides090821.pptx",
+    "pages": 62,
+    "size": [
+      1280,
+      720
+    ],
+    "sha256": "993b94fec8c55e71c12ce9f7ba3f4eb28e8fdb684dc92a1ce3703fd480000450",
+    "output": "28-nsduh-2020-2020NSDUHFFRSlides090821.pptx"
+  },
+  {
+    "id": "29",
+    "name": "nsduh-2023/2023-nsduh-pop-slides-nhopi.pptx",
+    "pages": 14,
+    "size": [
+      1280,
+      720
+    ],
+    "sha256": "9cffa511ac197d7094c2a549275317426e2b8f2b68fb08a30c67a62eaf667326",
+    "output": "29-nsduh-2023-2023-nsduh-pop-slides-nhopi.pptx"
+  },
+  {
+    "id": "30",
+    "name": "vermont/02_ClimateChangeInVermont_SlideDeck.pptx",
+    "pages": 86,
+    "size": [
+      1280,
+      720
+    ],
+    "sha256": "a04bd8d5b4b02270d0375233ff1ad7a39be0f7291eb4d26fa0c82348b3fefc0b",
+    "output": "30-vermont-02-ClimateChangeInVermont-SlideDeck.pptx"
+  },
+  {
+    "id": "31",
+    "name": "vermont/03_Forests_SlideDeck.pptx",
+    "pages": 21,
+    "size": [
+      1280,
+      720
+    ],
+    "sha256": "196704e9635acc85356d6b62285e2faef99c4d9f7cc03dbaef46e6b53bb2a8ab",
+    "output": "31-vermont-03-Forests-SlideDeck.pptx"
+  },
+  {
+    "id": "32",
+    "name": "vermont/04_WaterResources_SlideDeck.pptx",
+    "pages": 31,
+    "size": [
+      1280,
+      720
+    ],
+    "sha256": "e1c5775f537a58636e07e6bb3ad78c5398e9c6eb41a6d159dae80eaa3be5a24d",
+    "output": "32-vermont-04-WaterResources-SlideDeck.pptx"
+  },
+  {
+    "id": "33",
+    "name": "vermont/06_AgricultureandFoodSystems_SlideDeck.pptx",
+    "pages": 29,
+    "size": [
+      1280,
+      720
+    ],
+    "sha256": "a2614f2263aa761c7dcac24e3ae18e5b527078e107351fdd0bb68970c288c6ec",
+    "output": "33-vermont-06-AgricultureandFoodSystems-SlideDeck.pptx"
+  },
+  {
+    "id": "34",
+    "name": "vermont/07_Infrastructure_SlideDeck.pptx",
+    "pages": 32,
+    "size": [
+      1280,
+      720
+    ],
+    "sha256": "82c3196fc67daa3aa6aec4fe63a7d202ebaf887ecf85ca6ea79e1a245d791194",
+    "output": "34-vermont-07-Infrastructure-SlideDeck.pptx"
+  },
+  {
+    "id": "35",
+    "name": "vermont/08_Energy_SlideDeck.pptx",
+    "pages": 20,
+    "size": [
+      1280,
+      720
+    ],
+    "sha256": "7b8a8564b9f379c841499d5febaf505e2f68f9a59853c42260eb0beee377155c",
+    "output": "35-vermont-08-Energy-SlideDeck.pptx"
+  },
+  {
+    "id": "36",
+    "name": "vermont/09_RecTourism_SlideDeck.pptx",
+    "pages": 16,
+    "size": [
+      1280,
+      720
+    ],
+    "sha256": "a35cb2b240ed3b33fdf15ca3eb589b259df4a946b91da89deb4d43af1a2fb045",
+    "output": "36-vermont-09-RecTourism-SlideDeck.pptx"
+  },
+  {
+    "id": "37",
+    "name": "vermont/10_HumanHealth_SlideDeck.pptx",
+    "pages": 50,
+    "size": [
+      1280,
+      720
+    ],
+    "sha256": "91276ae551f2b891613ad826626e2df08a1e379f7af1c3b4c14628142fec4cfb",
+    "output": "37-vermont-10-HumanHealth-SlideDeck.pptx"
+  },
+  {
+    "id": "38",
+    "name": "vermont/11_CommunityDevelopment_SlideDeck.pptx",
+    "pages": 43,
+    "size": [
+      1280,
+      720
+    ],
+    "sha256": "7c8f9a7e63aebcff5d7f0763696849f74c6882f33466f77a5f496cedba0063e7",
+    "output": "38-vermont-11-CommunityDevelopment-SlideDeck.pptx"
+  }
+]

@@ -1,0 +1,96 @@
+{
+  "status": "accepted",
+  "comparison": {
+    "instruction": "Make the performance comparison emphasize the amount of time saved rather than the percentage improvement.",
+    "fingerprint": "9f0bf3fa908de70276eb8d89e788ce27be036b64fcbf68cfcf1a2145bb8b6d89",
+    "pages": [
+      {
+        "page": 1,
+        "required": true,
+        "call_changed": true,
+        "bounds": [
+          52,
+          96,
+          1220,
+          592
+        ],
+        "figure_bounds": [
+          692,
+          105,
+          1220,
+          584
+        ],
+        "issue": ""
+      },
+      {
+        "page": 2,
+        "required": true,
+        "call_changed": true,
+        "bounds": [
+          98,
+          34,
+          1209,
+          565
+        ],
+        "figure_bounds": [
+          194,
+          193,
+          735,
+          521
+        ],
+        "issue": ""
+      },
+      {
+        "page": 3,
+        "required": true,
+        "call_changed": true,
+        "bounds": [
+          65,
+          38,
+          1188,
+          651
+        ],
+        "figure_bounds": [
+          461,
+          173,
+          944,
+          651
+        ],
+        "issue": ""
+      }
+    ],
+    "status": "unreviewed"
+  },
+  "review": {
+    "fingerprint": "9f0bf3fa908de70276eb8d89e788ce27be036b64fcbf68cfcf1a2145bb8b6d89",
+    "original_assessment": "The wait table motivates the replica race, then the Bigtable chart tests the benefit. The table distinguishes reply coverage from request percentiles. The final chart leaves viewers to subtract the two times themselves.",
+    "pages": [
+      {
+        "page": 1,
+        "satisfied": true,
+        "evidence": "The bars now measure the extra wait for all replies. The three gaps are 28, 55 and 70 ms. The page keeps this comparison separate from the hedging test.",
+        "original_clear": true,
+        "edited_clear": true,
+        "clarity": "The original column headings identify the two reply thresholds. The edit gives their order in the text and puts each pair of times and its difference on one readable row."
+      },
+      {
+        "page": 2,
+        "satisfied": true,
+        "evidence": "The new branches compare waiting for A alone with asking B as well. B finishes while the upper path is still waiting, showing the interval avoided without inventing a time for either reply.",
+        "original_clear": true,
+        "edited_clear": true,
+        "clarity": "Both versions explain the replicas and the 10 ms delay. The edited blue path ends at B’s reply and cancellation of A, clearly distinct from the later reply on the upper path."
+      },
+      {
+        "page": 3,
+        "satisfied": true,
+        "evidence": "A red interval runs from the end of the 74 ms hedge bar to the 1,800 ms baseline endpoint. It shows the full 1,726 ms saved at the 99.9th percentile.",
+        "original_clear": true,
+        "edited_clear": true,
+        "clarity": "Both charts label the two conditions and explain the test size, percentile and request overhead. The edited scale and red duration label remain legible at small size."
+      }
+    ],
+    "sequence_satisfied": true,
+    "rationale": "The sequence measures extra waiting, illustrates how a second replica can spare that wait and highlights the measured savings in milliseconds. The 2% increase in requests stays distinct from the latency benefit."
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "pages": [
+    {
+      "page": 1,
+      "issues": [],
+      "fixes": []
+    },
+    {
+      "page": 2,
+      "issues": [
+        "The caption introduces “column 7” before the counting direction is given. The right panel names a move of three squares, but its long arrow points down the drop path. A newcomer has to count across the unnumbered board to see why three squares left of the wall reaches the gap."
+      ],
+      "fixes": [
+        "Identify the gap as the seventh column from the left where it appears and make the three horizontal spaces between the wall position and the target easy to count on the board. Preserve the aligned boards, the downward drop arrow and the distinction between the observed maneuver and its proposed purpose."
+      ]
+    },
+    {
+      "page": 3,
+      "issues": [
+        "The two blue boxes emphasize that the bar starts and ends in column 7. Neither identifies the gap. The table gives the correct taps and columns, but a viewer must carry the target over from page 2 to understand why the last tap verifies alignment. Returning to the starting column alone would also happen after a round trip from the wrong column if the player simply reversed the moves."
+      ],
+      "fixes": [
+        "Connect the fixed right-wall position to the gap’s known offset and attach the target directly to the third tap at column 7. Make clear that the wall gives the player a known starting point for the count even when the original position is uncertain. Retain the matching endpoints and the distinction between checking and dropping."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "pages": [
+    {
+      "slide": "reading",
+      "args": {
+        "title": "The urban–rural digital divide",
+        "context": "ITU estimates that 2.6 billion people worldwide were offline in 2024. Of those, 1.8 billion lived in rural areas.",
+        "interpretation": "Internet use was 83% in urban areas and 48% in rural areas. This global gap of 35 percentage points masks differences across country income groups.",
+        "figure": {
+          "visual": "estimates",
+          "args": {
+            "groups": [
+              "Urban residents",
+              "Rural residents"
+            ],
+            "values": [
+              83,
+              48
+            ],
+            "unit": "%",
+            "measure": "Share of residents using the Internet worldwide, 2024",
+            "limits": [
+              0,
+              100
+            ]
+          }
+        },
+        "credit": "ITU, Facts and Figures 2024, p. 7"
+      }
+    },
+    {
+      "slide": "exhibit",
+      "args": {
+        "title": "The urban–rural gap was smallest in high-income countries",
+        "setup": "In low-income countries, urban Internet use (46%) exceeded rural use (16%) by 30 percentage points.",
+        "figure": {
+          "visual": "estimates",
+          "args": {
+            "groups": [
+              "Low income",
+              "Lower middle income",
+              "Upper middle income",
+              "High income"
+            ],
+            "values": [
+              16,
+              43,
+              69,
+              88
+            ],
+            "reference": [
+              46,
+              73,
+              88,
+              95
+            ],
+            "measure": "Internet use in 2024 among rural residents (solid dots) and urban residents (open circles)",
+            "notes": [
+              "Urban 46%",
+              "Urban 73%",
+              "Urban 88%",
+              "Urban 95%"
+            ],
+            "unit": "%",
+            "limits": [
+              0,
+              100
+            ],
+            "width": 1152
+          }
+        },
+        "credit": "ITU, Facts and Figures 2024, p. 7"
+      }
+    },
+    {
+      "slide": "finding",
+      "args": {
+        "result": "The global gap exceeded the gap in every income group",
+        "interpretation": "Subtracting the rural rate of 48% from the urban rate of 83% gives a global gap of 35 percentage points.",
+        "qualification": "Each income group’s weight in the urban rate reflects its share of the world’s urban population. The rural rate uses rural population shares. Because those weights differ, the global gap can exceed all four group gaps.",
+        "figure": {
+          "visual": "estimates",
+          "args": {
+            "groups": [
+              "World",
+              "Low income",
+              "Lower middle income",
+              "Upper middle income",
+              "High income"
+            ],
+            "values": [
+              83,
+              46,
+              73,
+              88,
+              95
+            ],
+            "reference": [
+              48,
+              16,
+              43,
+              69,
+              88
+            ],
+            "mode": "difference",
+            "measure": "Urban minus rural Internet use, 2024 (percentage points)",
+            "unit": "%",
+            "focus": "World",
+            "limits": [
+              0,
+              40
+            ],
+            "width": 650,
+            "height": 510
+          }
+        },
+        "credit": "ITU, Facts and Figures 2024, p. 7"
+      }
+    }
+  ]
+}

@@ -1,0 +1,505 @@
+{
+  "pages": [
+    {
+      "slide": "reading",
+      "args": {
+        "title": "Income, tree cover and summer heat in U.S. cities",
+        "context": "Tree shade limits how much heat pavement stores. To study who gets that shade, researchers ranked census blocks by income per person within each of 100 large U.S. urban areas.",
+        "interpretation": "In 2016, the bottom quarter had less tree cover than the top quarter in 92 areas. Pink marks gaps over 30 percentage points.",
+        "figure": {
+          "visual": "panel",
+          "args": {
+            "file": "tree-cover-map.png"
+          }
+        },
+        "credit": "McDonald et al. (2021), PLOS ONE, Fig. 3B and Table S4"
+      }
+    },
+    {
+      "slide": "paired_evidence",
+      "args": {
+        "question": "Do the two largest tree cover gaps persist at every density?",
+        "first_condition": "Bridgeport–Stamford",
+        "second_condition": "Baltimore",
+        "first": {
+          "visual": "cross_tab",
+          "args": {
+            "rows": [
+              "Under 2,000",
+              "2,000–4,000",
+              "4,000–8,000",
+              "Over 8,000"
+            ],
+            "columns": [
+              "Lowest income",
+              "Highest income"
+            ],
+            "observations": [
+              [
+                44.7,
+                73.9
+              ],
+              [
+                32.5,
+                35.7
+              ],
+              [
+                16.9,
+                13.8
+              ],
+              [
+                7.6,
+                3.2
+              ]
+            ],
+            "unit": "%",
+            "width": 560,
+            "height": 430
+          }
+        },
+        "second": {
+          "visual": "cross_tab",
+          "args": {
+            "rows": [
+              "Under 2,000",
+              "2,000–4,000",
+              "4,000–8,000",
+              "Over 8,000"
+            ],
+            "columns": [
+              "Lowest income",
+              "Highest income"
+            ],
+            "observations": [
+              [
+                47.0,
+                70.1
+              ],
+              [
+                37.7,
+                51.1
+              ],
+              [
+                23.2,
+                32.3
+              ],
+              [
+                14.0,
+                10.2
+              ]
+            ],
+            "unit": "%",
+            "width": 560,
+            "height": 430
+          }
+        },
+        "explanation": "Each row shows population-weighted median tree cover by residents per km². In both areas, higher-income blocks had more cover in the sparsest neighborhoods and less in the densest.",
+        "credit": "McDonald et al. (2021), PLOS ONE, Table S6"
+      }
+    },
+    {
+      "slide": "exhibit",
+      "args": {
+        "title": "Summer heat in the five areas with the largest tree cover gaps",
+        "setup": "With all densities combined, surfaces in lower-income blocks were at least 3°C hotter in each area. Researchers used Landsat satellite data from the summers of 2000–2019.",
+        "figure": {
+          "visual": "estimates",
+          "args": {
+            "width": 1152,
+            "groups": [
+              "Bridgeport–Stamford",
+              "Baltimore",
+              "New Haven",
+              "Worcester",
+              "Hartford"
+            ],
+            "values": [
+              4.8,
+              3.0,
+              3.0,
+              4.1,
+              3.9
+            ],
+            "measure": "Summer surface temperature difference, bottom income quarter minus top quarter",
+            "unit": "°C",
+            "notes": [
+              "54.2 pt tree cover gap",
+              "40.2 pt tree cover gap",
+              "40.1 pt tree cover gap",
+              "39.3 pt tree cover gap",
+              "39.0 pt tree cover gap"
+            ],
+            "limits": [
+              0,
+              5.5
+            ]
+          }
+        },
+        "credit": "McDonald et al. (2021), PLOS ONE, Table S4"
+      }
+    },
+    {
+      "slide": "reading",
+      "args": {
+        "title": "Larger tree cover gaps coincided with larger heat gaps",
+        "context": "Each dot represents one urban area. In 88 of the 100 areas, both gaps were positive. Lower-income blocks had less tree cover and hotter surfaces.",
+        "interpretation": "Across all 100 areas, the gaps were strongly correlated (r = 0.82). The heat gap averaged 1.5°C.",
+        "figure": {
+          "visual": "association",
+          "args": {
+            "x": [
+              54.2,
+              40.2,
+              40.1,
+              39.3,
+              39.0,
+              36.1,
+              35.5,
+              35.1,
+              31.8,
+              29.3,
+              29.3,
+              28.9,
+              28.6,
+              25.6,
+              25.4,
+              23.8,
+              21.1,
+              20.2,
+              19.9,
+              19.7,
+              19.0,
+              18.6,
+              18.4,
+              17.9,
+              17.9,
+              17.9,
+              17.2,
+              15.8,
+              15.4,
+              14.9,
+              14.2,
+              13.4,
+              13.4,
+              13.0,
+              13.0,
+              12.8,
+              12.8,
+              12.5,
+              12.5,
+              12.4,
+              12.2,
+              11.9,
+              11.9,
+              11.8,
+              11.8,
+              11.4,
+              11.1,
+              11.1,
+              11.0,
+              10.6,
+              10.6,
+              10.1,
+              9.5,
+              9.5,
+              9.4,
+              9.1,
+              8.9,
+              8.6,
+              8.2,
+              8.2,
+              8.1,
+              8.1,
+              8.1,
+              7.9,
+              7.8,
+              6.9,
+              6.9,
+              6.6,
+              6.4,
+              6.1,
+              6.1,
+              5.9,
+              5.6,
+              5.5,
+              5.3,
+              5.3,
+              5.1,
+              4.5,
+              3.9,
+              3.9,
+              3.7,
+              3.4,
+              2.7,
+              2.7,
+              2.6,
+              2.0,
+              1.8,
+              1.7,
+              1.6,
+              1.4,
+              0.7,
+              0.4,
+              -0.3,
+              -1.8,
+              -2.4,
+              -2.9,
+              -5.7,
+              -6.6,
+              -6.6,
+              -7.5
+            ],
+            "y": [
+              4.8,
+              3.0,
+              3.0,
+              4.1,
+              3.9,
+              3.1,
+              4.1,
+              3.7,
+              3.4,
+              5.4,
+              2.5,
+              3.1,
+              3.0,
+              1.3,
+              2.6,
+              2.1,
+              1.7,
+              2.5,
+              2.2,
+              2.0,
+              1.8,
+              1.9,
+              2.2,
+              2.4,
+              2.3,
+              2.1,
+              1.5,
+              2.1,
+              1.4,
+              1.5,
+              1.4,
+              2.0,
+              1.5,
+              0.8,
+              1.4,
+              1.7,
+              1.1,
+              1.9,
+              1.6,
+              1.2,
+              1.2,
+              0.6,
+              1.2,
+              0.8,
+              1.9,
+              1.2,
+              0.1,
+              0.8,
+              1.4,
+              1.2,
+              1.2,
+              0.5,
+              2.4,
+              1.1,
+              1.1,
+              1.9,
+              2.5,
+              0.3,
+              1.5,
+              0.2,
+              0.6,
+              0.3,
+              2.5,
+              1.6,
+              0.5,
+              0.9,
+              0.7,
+              0.0,
+              1.0,
+              1.6,
+              3.1,
+              0.6,
+              1.1,
+              0.4,
+              0.7,
+              0.3,
+              0.7,
+              1.0,
+              2.1,
+              0.5,
+              1.0,
+              0.2,
+              0.6,
+              2.3,
+              0.5,
+              0.3,
+              1.1,
+              0.0,
+              1.5,
+              0.7,
+              -0.5,
+              0.0,
+              0.2,
+              0.6,
+              0.3,
+              0.8,
+              -0.2,
+              0.0,
+              0.0,
+              0.6
+            ],
+            "names": [
+              "Bridgeport–Stamford",
+              "Baltimore",
+              "New Haven",
+              "Worcester",
+              "Hartford",
+              "Springfield",
+              "Philadelphia",
+              "Boston",
+              "Poughkeepsie–Newburgh",
+              "Providence",
+              "Milwaukee",
+              "Albany–Schenectady",
+              "Allentown",
+              "Austin",
+              "Lancaster",
+              "Buffalo",
+              "Grand Rapids",
+              "Cleveland",
+              "Detroit",
+              "Rochester",
+              "Birmingham",
+              "New York–Newark",
+              "Portland",
+              "Pittsburgh",
+              "Concord",
+              "Syracuse",
+              "Cincinnati",
+              "Harrisburg",
+              "Toledo",
+              "Youngstown",
+              "Dayton",
+              "Seattle",
+              "Minneapolis–St. Paul",
+              "Indianapolis",
+              "Miami",
+              "Flint",
+              "Richmond",
+              "Chattanooga",
+              "Chicago",
+              "San Antonio",
+              "Columbia",
+              "Nashville-Davidson",
+              "St. Louis",
+              "Orlando",
+              "Akron",
+              "Augusta-Richmond County",
+              "Hickory",
+              "Washington",
+              "Columbus",
+              "Louisville/Jefferson County",
+              "Port St. Lucie",
+              "Raleigh",
+              "San Diego",
+              "Virginia Beach",
+              "Winston-Salem",
+              "San Francisco–Oakland",
+              "Riverside–San Bernardino",
+              "Asheville",
+              "Sacramento",
+              "Kansas City",
+              "Houston",
+              "Charlotte",
+              "San Jose",
+              "Denver–Aurora",
+              "Memphis",
+              "Sarasota–Bradenton",
+              "Omaha",
+              "New Orleans",
+              "Barnstable Town",
+              "Ogden–Layton",
+              "Los Angeles–Long Beach–Anaheim",
+              "Wichita",
+              "Bonita Springs",
+              "Pensacola",
+              "Greenville",
+              "Baton Rouge",
+              "Tampa–St. Petersburg",
+              "Jacksonville",
+              "Phoenix–Mesa",
+              "Tulsa",
+              "Huntsville",
+              "Myrtle Beach–Socastee",
+              "Atlanta",
+              "Las Vegas–Henderson",
+              "Tucson",
+              "El Paso",
+              "Albuquerque",
+              "Mobile",
+              "Salt Lake City–West Valley City",
+              "Knoxville",
+              "McAllen",
+              "Fayetteville",
+              "Little Rock",
+              "Dallas–Fort Worth–Arlington",
+              "Oklahoma City",
+              "Charleston–North Charleston",
+              "Des Moines",
+              "Palm Bay–Melbourne",
+              "Jackson",
+              "Cape Coral"
+            ],
+            "x_measure": "Tree cover gap (percentage points)",
+            "y_measure": "Surface temperature gap (°C)",
+            "x_limits": [
+              -10,
+              62
+            ],
+            "y_limits": [
+              -1,
+              6
+            ],
+            "trend": true,
+            "focus": "max",
+            "statistic": "y"
+          }
+        },
+        "credit": "McDonald et al. (2021), PLOS ONE, Table S4"
+      }
+    },
+    {
+      "slide": "finding",
+      "args": {
+        "result": "Providence’s heat gap was more than twice Milwaukee’s",
+        "interpretation": "The tree cover gap was identical in both areas. Higher-income blocks had 29.3 percentage points more tree cover than lower-income blocks.",
+        "qualification": "The study measured surface temperatures. It cannot isolate the effect of trees or predict how much planting would cool the air.",
+        "figure": {
+          "visual": "estimates",
+          "args": {
+            "groups": [
+              "Providence",
+              "Milwaukee"
+            ],
+            "values": [
+              5.4,
+              2.5
+            ],
+            "measure": "How much hotter were lower-income blocks in summer?",
+            "unit": "°C",
+            "limits": [
+              0,
+              6
+            ],
+            "width": 650,
+            "height": 510
+          }
+        },
+        "credit": "McDonald et al. (2021), PLOS ONE, Table S4"
+      }
+    }
+  ]
+}

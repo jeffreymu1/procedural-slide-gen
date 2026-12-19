@@ -1,0 +1,1 @@
+Create 3 slides presenting the main findings of the paper [Racial Disparities in Automated Speech Recognition](https://fairspeech.stanford.edu/?utm_source=chatgpt.com). Compare the performance of the five speech recognition systems across demographic groups.

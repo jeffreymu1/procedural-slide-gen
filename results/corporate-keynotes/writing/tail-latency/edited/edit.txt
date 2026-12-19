@@ -1,0 +1,1 @@
+Make the performance comparison emphasize the amount of time saved rather than the percentage improvement.

@@ -1,0 +1,1 @@
+Create 3 slides explaining how Google uses redundant requests to reduce latency in large-scale distributed systems. Illustrate the technique and its performance benefits using findings from [The Tail at Scale](https://research.google/pubs/the-tail-at-scale/?utm_source=chatgpt.com).

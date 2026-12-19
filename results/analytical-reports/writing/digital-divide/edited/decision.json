@@ -1,0 +1,96 @@
+{
+  "status": "accepted",
+  "comparison": {
+    "instruction": "Make the comparison emphasize how much rural internet adoption would need to increase to reach urban levels in each income group.",
+    "fingerprint": "ec04906a237fb5655c5bc000deb0c6e0cee7344d70997fdacd4991c02dd1b153",
+    "pages": [
+      {
+        "page": 1,
+        "required": true,
+        "call_changed": true,
+        "bounds": [
+          53,
+          111,
+          1190,
+          595
+        ],
+        "figure_bounds": [
+          654,
+          122,
+          1091,
+          595
+        ],
+        "issue": ""
+      },
+      {
+        "page": 2,
+        "required": true,
+        "call_changed": true,
+        "bounds": [
+          64,
+          35,
+          1181,
+          634
+        ],
+        "figure_bounds": [
+          351,
+          198,
+          834,
+          634
+        ],
+        "issue": ""
+      },
+      {
+        "page": 3,
+        "required": true,
+        "call_changed": true,
+        "bounds": [
+          53,
+          99,
+          1217,
+          569
+        ],
+        "figure_bounds": [
+          214,
+          185,
+          631,
+          567
+        ],
+        "issue": ""
+      }
+    ],
+    "status": "unreviewed"
+  },
+  "review": {
+    "fingerprint": "ec04906a237fb5655c5bc000deb0c6e0cee7344d70997fdacd4991c02dd1b153",
+    "original_assessment": "The original moves from world rates to four income groups and explains why the world gap can exceed all four. The opening prose repeats the bars, and urban rates sit far from the open circles on page 2.",
+    "pages": [
+      {
+        "page": 1,
+        "satisfied": true,
+        "evidence": "The new flow shows 35 of 100 rural residents moving from offline to online to raise use from 48 to 83, leaving 17 offline.",
+        "original_clear": true,
+        "edited_clear": true,
+        "clarity": "The original bars label both populations. The edited text specifies the hypothetical change per 100 rural residents, and a distinct band carries the 35 to the target."
+      },
+      {
+        "page": 2,
+        "satisfied": true,
+        "evidence": "The bars now measure increases from zero. Low and lower middle income tie at 30 percentage points, followed by 19 and 7.",
+        "original_clear": true,
+        "edited_clear": true,
+        "clarity": "The original identifies the two dots in words. The edit spells out percentage points and pairs every bar with readable rural and urban rates."
+      },
+      {
+        "page": 3,
+        "satisfied": true,
+        "evidence": "Dividing each gap by the rural rate changes the bar lengths. Equal 30-point increases require about 188% growth from 16% and 70% from 43%.",
+        "original_clear": true,
+        "edited_clear": true,
+        "clarity": "The original weighting explanation is small but readable. The edit names the denominator and places growth percentages at the bar ends."
+      }
+    ],
+    "sequence_satisfied": true,
+    "rationale": "The global example establishes the target. The next two charts give both the absolute and relative increases for every income group, making the effect of different starting rates clear."
+  }
+}

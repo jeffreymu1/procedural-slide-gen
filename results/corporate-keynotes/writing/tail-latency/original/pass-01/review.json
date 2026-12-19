@@ -1,0 +1,33 @@
+{
+  "pages": [
+    {
+      "page": 1,
+      "issues": [
+        "The table puts “95% of replies” above “95th percentile” without identifying what the percentile ranks. The prose explains the median, but a new viewer can easily read 32 ms as another statistic about individual server replies. That distinction matters when page 3 reports a percentile across complete reads.",
+        "The red outline singles out 40 ms while the darkest cell draws attention to 140 ms. Neither cue identifies the full 12-to-40 ms comparison that motivates the cost of waiting for the last few replies."
+      ],
+      "fixes": [
+        "Identify the columns as the share of replies required within one request and the rows as wait-time statistics across requests. Keep the six measured times and their units.",
+        "Make the two median cells read as one comparison and attach the more-than-threefold increase to that pair. Keep the higher percentiles available as supporting evidence."
+      ]
+    },
+    {
+      "page": 2,
+      "issues": [
+        "Page 1 concerns many servers doing work for one request. The switch to two interchangeable servers on page 2 leaves unclear which work is duplicated. A viewer could reasonably infer that the client repeats the entire 100-server read described on page 3.",
+        "The two arrows leave the client at the same point, and the heavier blue path runs straight to a reply from B. A’s path ends at its box. The drawing suggests an immediate parallel send with B as the only possible winner. Only the separate paragraphs establish the wait, the race and the cancellation.",
+        "The bold source line at bottom left is larger and darker than the explanation beside the diagram. At sequence size it competes with the steps and breaks the quieter attribution treatment on pages 1 and 3."
+      ],
+      "fixes": [
+        "Connect the separate Bigtable example to the opening problem by identifying the pictured read as one outstanding part of a larger operation. Explain why a reply from another copy of the same data can satisfy that part while the operation still collects every required result.",
+        "Show A still pending at the 10 ms decision point and attach the condition for sending B there. Make both requests visibly eligible to finish, then show B winning this example and the client canceling A. Keep the timing illustrative beyond the documented delay.",
+        "Give the attribution the same secondary visual weight and placement as the other source lines, retaining the page 77 reference."
+      ]
+    },
+    {
+      "page": 3,
+      "issues": [],
+      "fixes": []
+    }
+  ]
+}

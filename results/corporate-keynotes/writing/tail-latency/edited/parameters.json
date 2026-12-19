@@ -1,0 +1,125 @@
+{
+  "pages": [
+    {
+      "slide": "briefing",
+      "args": {
+        "claim": "One slow server can hold up a whole request",
+        "explanation": "One Google service split each request across many servers. Google compared the time to collect 95% of replies with the time to collect all of them.\n\nThe bars show the extra wait at each percentile across requests. The median rose by 28 ms.",
+        "figure": {
+          "visual": "benchmark",
+          "args": {
+            "names": [
+              "Median wait\n12 to 40 ms",
+              "95th percentile\n32 to 87 ms",
+              "99th percentile\n70 to 140 ms"
+            ],
+            "values": [
+              40,
+              87,
+              140
+            ],
+            "reference": [
+              12,
+              32,
+              70
+            ],
+            "measure": "change",
+            "unit": " ms"
+          }
+        },
+        "credit": "Dean & Barroso, The Tail at Scale (2013), Table 1"
+      }
+    },
+    {
+      "slide": "walkthrough",
+      "args": {
+        "conditions": "How a hedged request saves time on a Bigtable read",
+        "steps": [
+          "The client needs every part of the read. Servers A and B each hold a copy of one part.",
+          "The client asks A. If A hasn’t replied after 10 ms, the client can hedge by asking B for the same data.",
+          "The client accepts the first reply and cancels the other request. Here B answers first, saving the rest of the wait for A."
+        ],
+        "figure": {
+          "visual": "topology",
+          "args": {
+            "tiers": [
+              [
+                "No reply\nin 10 ms"
+              ],
+              [
+                "A only",
+                "Ask B too"
+              ],
+              [
+                "Still waiting",
+                "B replies\nCancel A"
+              ],
+              [
+                "A replies"
+              ]
+            ],
+            "links": [
+              [
+                "No reply\nin 10 ms",
+                "A only"
+              ],
+              [
+                "No reply\nin 10 ms",
+                "Ask B too"
+              ],
+              [
+                "A only",
+                "Still waiting"
+              ],
+              [
+                "Ask B too",
+                "B replies\nCancel A"
+              ],
+              [
+                "Still waiting",
+                "A replies"
+              ]
+            ],
+            "route": [
+              "No reply\nin 10 ms",
+              "Ask B too",
+              "B replies\nCancel A"
+            ]
+          }
+        },
+        "consequence": "Dean & Barroso, The Tail at Scale (2013), p. 77",
+        "current": 3
+      }
+    },
+    {
+      "slide": "evidence",
+      "args": {
+        "heading": "Hedging saved 1,726 ms at the 99.9th percentile",
+        "context": "In Google’s Bigtable test, each read spanned 1,000 keys across 100 servers. The chart compares the time by which 99.9% of reads finished. Hedging increased the request count by 2%.",
+        "figure": {
+          "visual": "schedule",
+          "args": {
+            "tasks": [
+              "No hedge",
+              "10 ms hedge",
+              "Time saved"
+            ],
+            "starts": [
+              0,
+              0,
+              74
+            ],
+            "durations": [
+              1800,
+              74,
+              1726
+            ],
+            "unit": " ms",
+            "focus": "Time saved"
+          }
+        },
+        "credit": "Dean & Barroso, The Tail at Scale (2013), p. 77"
+      }
+    }
+  ]
+}

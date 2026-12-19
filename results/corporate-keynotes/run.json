@@ -1,0 +1,7 @@
+{
+  "model": "gpt-6.3-astra",
+  "effort": "high",
+  "learning_passes": 1,
+  "learning_reviews": 0,
+  "writer_reviews": 1
+}

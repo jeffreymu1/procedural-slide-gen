@@ -1,0 +1,5 @@
+Slide 2 now pairs an illustration of the solid forearm overlapping a translucent blue phantom hand with the three participants’ six-month reports. The example establishes the visual distinction while the source panel preserves all three reported positions. P1’s outline remains faint against white. Slides 1, 3, 4 and 5 rendered identically to the first edit.
+
+Slides 1 and 3 show the translucent hand over P3’s shirt and P2’s chest. Slide 3 keeps the full scan panel alongside P2, so the scan dates are small in preview. Slides 4 and 5 repeat the same illustrated hand to compare phantom touch and movement. The mirror photograph remains separate from the illustration so the reflection and the felt hand are distinguishable.
+
+The transparency is part of the supplied artwork. The catalog provides no separate opacity control for the drawn hand, and the supplied files lack matched image layers. The blue hand illustrates a possible sensation and does not reconstruct a specific participant’s posture.

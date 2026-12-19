@@ -1,0 +1,115 @@
+{
+  "pages": [
+    {
+      "slide": "briefing",
+      "args": {
+        "claim": "One slow server can hold up a whole request",
+        "explanation": "Google measured how long one service took to collect replies from many servers working on the same request.\n\nThe median wait more than tripled, from 12 ms for 95% of the replies to 40 ms for all of them.",
+        "figure": {
+          "visual": "incidence",
+          "args": {
+            "rows": [
+              "Median wait",
+              "95th percentile",
+              "99th percentile"
+            ],
+            "columns": [
+              "95% of replies",
+              "All replies"
+            ],
+            "counts": [
+              [
+                12,
+                40
+              ],
+              [
+                32,
+                87
+              ],
+              [
+                70,
+                140
+              ]
+            ],
+            "unit": " ms",
+            "cell": [
+              0,
+              1
+            ]
+          }
+        },
+        "credit": "Dean & Barroso, The Tail at Scale (2013), Table 1"
+      }
+    },
+    {
+      "slide": "walkthrough",
+      "args": {
+        "conditions": "How a hedged request works in Google’s Bigtable test",
+        "steps": [
+          "Two servers hold copies of the same data. The client sends its read request to server A.",
+          "If A hasn’t replied after 10 ms, the client sends the same request to B. Either server can still answer.",
+          "The client accepts the first reply and cancels the other request. Here, B answers first."
+        ],
+        "figure": {
+          "visual": "topology",
+          "args": {
+            "tiers": [
+              [
+                "Client"
+              ],
+              [
+                "Server A\nat start",
+                "Server B\nafter 10 ms"
+              ],
+              [
+                "Client gets\nB’s reply"
+              ]
+            ],
+            "links": [
+              [
+                "Client",
+                "Server A\nat start"
+              ],
+              [
+                "Client",
+                "Server B\nafter 10 ms"
+              ],
+              [
+                "Server B\nafter 10 ms",
+                "Client gets\nB’s reply"
+              ]
+            ],
+            "route": [
+              "Client",
+              "Server B\nafter 10 ms",
+              "Client gets\nB’s reply"
+            ]
+          }
+        },
+        "consequence": "Dean & Barroso, The Tail at Scale (2013), p. 77"
+      }
+    },
+    {
+      "slide": "evidence",
+      "args": {
+        "heading": "Hedging cut the 99.9th percentile read time by 96%",
+        "context": "In Google’s Bigtable test, each read covered 1,000 keys across 100 servers. Each bar shows the time by which 99.9% of reads finished. With a 10 ms delay, hedging increased the request count by 2%.",
+        "figure": {
+          "visual": "benchmark",
+          "args": {
+            "names": [
+              "No hedge",
+              "10 ms hedge"
+            ],
+            "values": [
+              1800,
+              74
+            ],
+            "unit": " ms"
+          }
+        },
+        "credit": "Dean & Barroso, The Tail at Scale (2013), p. 77"
+      }
+    }
+  ]
+}

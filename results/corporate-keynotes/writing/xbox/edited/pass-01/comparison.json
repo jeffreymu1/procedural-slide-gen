@@ -1,0 +1,97 @@
+{
+  "instruction": "Make the controller feel like a single physical object that transforms around the needs of the player throughout the demonstration.",
+  "fingerprint": "b201e760750eeee26511ebffb8d4b99c95fcc1babe1cf89f49c4658a86b50f8b",
+  "pages": [
+    {
+      "page": 1,
+      "required": true,
+      "call_changed": true,
+      "bounds": [
+        65,
+        104,
+        1174,
+        690
+      ],
+      "figure_bounds": [
+        70,
+        167,
+        1077,
+        657
+      ],
+      "issue": ""
+    },
+    {
+      "page": 2,
+      "required": true,
+      "call_changed": true,
+      "bounds": [
+        52,
+        38,
+        1225,
+        690
+      ],
+      "figure_bounds": [
+        88,
+        120,
+        1225,
+        657
+      ],
+      "issue": ""
+    },
+    {
+      "page": 3,
+      "required": true,
+      "call_changed": true,
+      "bounds": [
+        56,
+        90,
+        1224,
+        611
+      ],
+      "figure_bounds": [
+        56,
+        173,
+        1224,
+        507
+      ],
+      "issue": ""
+    },
+    {
+      "page": 4,
+      "required": true,
+      "call_changed": true,
+      "bounds": [
+        56,
+        125,
+        1191,
+        583
+      ],
+      "figure_bounds": [
+        56,
+        125,
+        1191,
+        534
+      ],
+      "issue": ""
+    },
+    {
+      "page": 5,
+      "required": true,
+      "call_changed": true,
+      "bounds": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "figure_bounds": [
+        0,
+        0,
+        1280,
+        720
+      ],
+      "issue": ""
+    }
+  ],
+  "status": "unreviewed"
+}

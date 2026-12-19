@@ -1,0 +1,148 @@
+{
+  "status": "accepted",
+  "comparison": {
+    "instruction": "Reframe the income comparisons so that the wealthiest neighborhoods serve as the baseline throughout.",
+    "fingerprint": "457a02af72a202151512ea1aa0b0d7322f5988a53f3cc66318dc16d447e82dd3",
+    "pages": [
+      {
+        "page": 1,
+        "required": true,
+        "call_changed": true,
+        "bounds": [
+          53,
+          93,
+          1215,
+          685
+        ],
+        "figure_bounds": [
+          524,
+          107,
+          1173,
+          595
+        ],
+        "issue": ""
+      },
+      {
+        "page": 2,
+        "required": true,
+        "call_changed": true,
+        "bounds": [
+          64,
+          27,
+          1214,
+          637
+        ],
+        "figure_bounds": [
+          217,
+          217,
+          1214,
+          569
+        ],
+        "issue": ""
+      },
+      {
+        "page": 3,
+        "required": true,
+        "call_changed": true,
+        "bounds": [
+          64,
+          83,
+          1190,
+          644
+        ],
+        "figure_bounds": [
+          351,
+          209,
+          819,
+          644
+        ],
+        "issue": ""
+      },
+      {
+        "page": 4,
+        "required": true,
+        "call_changed": true,
+        "bounds": [
+          53,
+          105,
+          1185,
+          595
+        ],
+        "figure_bounds": [
+          585,
+          171,
+          1177,
+          497
+        ],
+        "issue": ""
+      },
+      {
+        "page": 5,
+        "required": true,
+        "call_changed": true,
+        "bounds": [
+          52,
+          90,
+          1212,
+          603
+        ],
+        "figure_bounds": [
+          213,
+          149,
+          613,
+          603
+        ],
+        "issue": ""
+      }
+    ],
+    "status": "unreviewed"
+  },
+  "review": {
+    "fingerprint": "457a02af72a202151512ea1aa0b0d7322f5988a53f3cc66318dc16d447e82dd3",
+    "original_assessment": "The map motivates the two density comparisons. The sequence then links cover to surface heat across 100 areas and returns to two highlighted cities to explain the limits of the association. The map key is tiny, and the two gap measures initially use opposite subtraction orders.",
+    "pages": [
+      {
+        "page": 1,
+        "satisfied": true,
+        "evidence": "Signed bars replace the map. Relative to the wealthiest quarter, Bridgeport–Stamford extends 54.2 points left of zero and Cape Coral 7.5 points right.",
+        "original_clear": true,
+        "edited_clear": true,
+        "clarity": "The original caption repeats the tiny map key at a readable size. The edit loses geographic coverage but clearly names the selected areas, the subtraction and the units."
+      },
+      {
+        "page": 2,
+        "satisfied": true,
+        "evidence": "Both heatmaps put the wealthiest quarter first. The outlines now mark the first poorer-group values above that reference, 16.9% against 13.8% and 14.0% against 10.2%.",
+        "original_clear": true,
+        "edited_clear": true,
+        "clarity": "Both versions identify the cities and residents per square kilometer. The edited note clearly ties the outlined cells to the change in which group has more cover."
+      },
+      {
+        "page": 3,
+        "satisfied": true,
+        "evidence": "All five cover differences now extend left from zero as shortfalls. Bridgeport–Stamford pairs −54.2 points of cover with +4.8°C of surface heat.",
+        "original_clear": true,
+        "edited_clear": true,
+        "clarity": "The original explains two opposing subtraction orders. The edit gives a single direction for the comparison and keeps each temperature aligned with its city."
+      },
+      {
+        "page": 4,
+        "satisfied": true,
+        "evidence": "The point cloud flips horizontally. Both highlighted areas move to −29.3 points, the fitted line slopes down and the correlation becomes −0.82.",
+        "original_clear": true,
+        "edited_clear": true,
+        "clarity": "Both charts label the axes and connect the named cities to their points. The edited text explains why left of zero and above zero means less cover and hotter surfaces for the poorest blocks."
+      },
+      {
+        "page": 5,
+        "satisfied": true,
+        "evidence": "Open circles now anchor both cities at their own wealthiest quarter. The filled dots show the poorest quarter 5.4°C hotter in Providence and 2.5°C hotter in Milwaukee.",
+        "original_clear": true,
+        "edited_clear": true,
+        "clarity": "The original names the hotter group but leaves its reference implicit. The edit defines both symbols and retains the equal tree shortfalls and the caution about causation."
+      }
+    ],
+    "sequence_satisfied": true,
+    "rationale": "The wealthiest quarter provides a consistent reference for cover and surface heat. The edit preserves the local reversals by density and the contrast between cities with the same cover shortfall."
+  }
+}

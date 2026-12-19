@@ -1,0 +1,130 @@
+{
+  "pages": [
+    {
+      "slide": "briefing",
+      "args": {
+        "claim": "Two copies of a shared list",
+        "explanation": "A local-first app reads and writes data on each device. Both copies start with one open task. You can edit either copy offline. The app saves your changes on that device, so they’re still there when you reopen it.",
+        "figure": {
+          "visual": "topology",
+          "args": {
+            "tiers": [
+              [
+                "To-do list"
+              ],
+              [
+                "Device 1\nWater plants (open)",
+                "Device 2\nWater plants (open)"
+              ]
+            ],
+            "links": [
+              [
+                "To-do list",
+                "Device 1\nWater plants (open)"
+              ],
+              [
+                "To-do list",
+                "Device 2\nWater plants (open)"
+              ]
+            ]
+          }
+        },
+        "credit": "Kleppmann et al., Local-first software (2019)"
+      }
+    },
+    {
+      "slide": "paired",
+      "args": {
+        "question": "What gets lost if one copy replaces the other?",
+        "left_label": "Device 1 adds a task offline",
+        "right_label": "Device 2 checks off a task offline",
+        "left": {
+          "visual": "interface",
+          "args": {
+            "fields": [
+              "Shared list",
+              "Task 1",
+              "Task 2"
+            ],
+            "values": [
+              "To-do list",
+              "Water plants (open)",
+              "Buy milk (open)"
+            ],
+            "focus": "Task 2",
+            "compact": true,
+            "status": "Missing the checkmark"
+          }
+        },
+        "right": {
+          "visual": "interface",
+          "args": {
+            "fields": [
+              "Shared list",
+              "Task 1",
+              "Task 2"
+            ],
+            "values": [
+              "To-do list",
+              "Water plants (done)",
+              "Buy milk (open)"
+            ],
+            "focus": "Task 1",
+            "checked": [
+              "Task 1"
+            ],
+            "hidden": [
+              "Task 2"
+            ],
+            "compact": true,
+            "status": "Missing “Buy milk”"
+          }
+        }
+      }
+    },
+    {
+      "slide": "evidence",
+      "args": {
+        "heading": "The copies match again after syncing",
+        "context": "When the devices reconnect, each applies the other’s edit using the merge rules of a conflict-free replicated data type (CRDT). Both show “Water plants” as done and “Buy milk” as open.",
+        "figure": {
+          "visual": "topology",
+          "args": {
+            "tiers": [
+              [
+                "Device 1",
+                "Device 2"
+              ],
+              [
+                "Adds\n“Buy milk”",
+                "Checks off\n“Water plants”"
+              ],
+              [
+                "Matching lists"
+              ]
+            ],
+            "links": [
+              [
+                "Device 1",
+                "Adds\n“Buy milk”"
+              ],
+              [
+                "Device 2",
+                "Checks off\n“Water plants”"
+              ],
+              [
+                "Adds\n“Buy milk”",
+                "Matching lists"
+              ],
+              [
+                "Checks off\n“Water plants”",
+                "Matching lists"
+              ]
+            ]
+          }
+        },
+        "credit": "Kleppmann et al., Local-first software (2019), CRDT example"
+      }
+    }
+  ]
+}

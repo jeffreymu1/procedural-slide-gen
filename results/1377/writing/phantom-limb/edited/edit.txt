@@ -1,0 +1,1 @@
+Visually distinguish the physically present limb from the perceived phantom limb using transparency and overlapping representations.

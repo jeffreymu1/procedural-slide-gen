@@ -1,0 +1,61 @@
+{
+  "instruction": "Make the synchronization process visually feel like two independent versions of the same document drifting apart and coming back together.",
+  "fingerprint": "509bded0f016fae20ee123f6524f73bbf471413c914ab8d57172cde6ee8eefa2",
+  "pages": [
+    {
+      "page": 1,
+      "required": true,
+      "call_changed": true,
+      "bounds": [
+        52,
+        99,
+        1225,
+        589
+      ],
+      "figure_bounds": [
+        505,
+        99,
+        1225,
+        589
+      ],
+      "issue": ""
+    },
+    {
+      "page": 2,
+      "required": true,
+      "call_changed": true,
+      "bounds": [
+        79,
+        142,
+        1201,
+        446
+      ],
+      "figure_bounds": [
+        79,
+        168,
+        1201,
+        446
+      ],
+      "issue": ""
+    },
+    {
+      "page": 3,
+      "required": true,
+      "call_changed": true,
+      "bounds": [
+        64,
+        38,
+        1198,
+        650
+      ],
+      "figure_bounds": [
+        172,
+        182,
+        1017,
+        650
+      ],
+      "issue": ""
+    }
+  ],
+  "status": "unreviewed"
+}

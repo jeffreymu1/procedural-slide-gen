@@ -1,0 +1,32 @@
+[
+  {
+    "topic": "speech-recognition",
+    "slides": 3,
+    "original": "writing/speech-recognition/original/deck.pptx",
+    "edited": "writing/speech-recognition/edited/deck.pptx",
+    "edit_status": "accepted",
+    "edit_request": "Make it immediately apparent whether the systems that perform better overall are also the ones with smaller racial disparities.",
+    "original_sha256": "07a29481fec69ae1b23c652868a47a3cde67b50e8115d796b331fbb923d6ef0d",
+    "edited_sha256": "aed42efd3057bb153bf2c0c14d99a7c8fb47330b319473adac56b8735600e45e"
+  },
+  {
+    "topic": "digital-divide",
+    "slides": 3,
+    "original": "writing/digital-divide/original/deck.pptx",
+    "edited": "writing/digital-divide/edited/deck.pptx",
+    "edit_status": "accepted",
+    "edit_request": "Make the comparison emphasize how much rural internet adoption would need to increase to reach urban levels in each income group.",
+    "original_sha256": "0d44f2ffd2267098871f373353f2d855a9dac91886aade016b7199835c17968a",
+    "edited_sha256": "3ef35be6e83942de9230a32e31281237d46ee31eae05bc94bcd7f81891e9ec83"
+  },
+  {
+    "topic": "tree-cover",
+    "slides": 5,
+    "original": "writing/tree-cover/original/deck.pptx",
+    "edited": "writing/tree-cover/edited/deck.pptx",
+    "edit_status": "accepted",
+    "edit_request": "Reframe the income comparisons so that the wealthiest neighborhoods serve as the baseline throughout.",
+    "original_sha256": "f7284b354c8baa3bf99abc30b2c83ebe56bba3f517e491336cbe250012815575",
+    "edited_sha256": "f431f60b5824e90273bab256dc10b30c5984f395a524446671b730633e321d6d"
+  }
+]

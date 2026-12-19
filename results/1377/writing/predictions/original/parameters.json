@@ -1,0 +1,105 @@
+{
+  "pages": [
+    {
+      "slide": "exhibit",
+      "args": {
+        "title": "Where would you draw the line for white voters?",
+        "figure": {
+          "visual": "picture",
+          "args": {
+            "file": "kim-predict.png",
+            "width": 1770,
+            "height": 720,
+            "labels": [
+              "",
+              ""
+            ],
+            "targets": [
+              [
+                0.787,
+                0.112
+              ],
+              [
+                0.787,
+                0.398
+              ]
+            ],
+            "crop": [
+              0,
+              0,
+              0.872,
+              1
+            ]
+          }
+        },
+        "caption": "The chart shows John McCain’s share of the 2008 vote in Colorado. Participants clicked once per income bracket to predict the two missing percentages.",
+        "credit": "Kim, Reinecke & Hullman (2017), supplement, p. 11"
+      }
+    },
+    {
+      "slide": "exhibit",
+      "args": {
+        "title": "An example prediction for white voters in Colorado",
+        "figure": {
+          "visual": "picture",
+          "args": {
+            "file": "kim-reveal.png",
+            "width": 1770,
+            "height": 720,
+            "labels": [
+              "Predicted 87%",
+              "Actual 55%"
+            ],
+            "targets": [
+              [
+                0.787,
+                0.112
+              ],
+              [
+                0.787,
+                0.398
+              ]
+            ],
+            "crop": [
+              0,
+              0,
+              0.872,
+              1
+            ]
+          }
+        },
+        "caption": "Three groups predicted first, then compared their guesses with the results. Did they recall vote shares more accurately than people who only studied the completed charts?",
+        "credit": "Kim, Reinecke & Hullman (2017), supplement, p. 17"
+      }
+    },
+    {
+      "slide": "explanation",
+      "args": {
+        "heading": "Predicting first improved recall",
+        "account": "After three minutes of paper-folding puzzles, participants tried to recall 12 vote shares from Colorado and Connecticut. Researchers measured how far each answer was from the actual share in percentage points (pp).",
+        "consequence": "All three prediction groups made significantly smaller errors than people who simply studied the charts. No prediction method clearly outperformed the others.",
+        "figure_first": false,
+        "figure": {
+          "visual": "comparison",
+          "args": {
+            "names": [
+              "Compare prediction with data",
+              "Compare and read accuracy feedback",
+              "Compare and explain the gap"
+            ],
+            "measure": "Estimated drop in absolute recall error vs. viewing alone",
+            "unit": " pp",
+            "values": [
+              2.3,
+              3.54,
+              4.08
+            ],
+            "width": 1060,
+            "height": 640
+          }
+        },
+        "credit": "Kim, Reinecke & Hullman (2017), Fig. 6a"
+      }
+    }
+  ]
+}

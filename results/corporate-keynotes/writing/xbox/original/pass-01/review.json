@@ -1,0 +1,43 @@
+{
+  "pages": [
+    {
+      "page": 1,
+      "issues": [],
+      "fixes": []
+    },
+    {
+      "page": 2,
+      "issues": [],
+      "fixes": []
+    },
+    {
+      "page": 3,
+      "issues": [
+        "The switch cords run off the edge of the photo on page 2. Page 3 correctly points to the A jack, but the close-up stops at an empty socket. The audience has to imagine the connection that turns a reachable switch into the A button.",
+        "The three widely spaced instructions on the right read like a setup guide. The payoff, “The game responds as if you pressed A,” sits below the source credit, far from the press that causes it."
+      ],
+      "fixes": [
+        "Make the path from one external switch to the A input visible as an example. Keep the precise A callout and the accurate 19-jack, 3.5 mm specification. Avoid implying that the page 2 photograph establishes a particular mapping.",
+        "Bring the press and its in-game result together with the connection. Trim the repeated directions to find the labeled jack and place the switch within reach, which the callout and page 2 already explain. Reserve the footer for attribution."
+      ]
+    },
+    {
+      "page": 4,
+      "issues": [
+        "The transition from one switch to two controllers depends on the sentence below the photo credit. The diagram gives five boxes equal weight and ends at “Copilot.” Its arrows show convergence, but the jobs of the two controls and the benefit of keeping the familiar thumbstick while moving A are detached from their respective paths."
+      ],
+      "fixes": [
+        "Attach steering and the A press to their respective paths and make it clear at the merge that the game receives both as one player’s input. Keep the example distinct from the photograph, which establishes proximity alone."
+      ]
+    },
+    {
+      "page": 5,
+      "issues": [
+        "The closing price, timing, store and platforms match the announcement. The sole “Xbox Wire” credit also appears to cover “External switches and joysticks sold separately,” which the supplied evidence attributes to the product specifications."
+      ],
+      "fixes": [
+        "Credit the specifications alongside Xbox Wire so the audience can trace the separate purchase qualification. Keep that qualification visible with the U.S. launch price."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "pages": [
+    {
+      "slide": "reading",
+      "args": {
+        "title": "Speech recognition errors per 100 words",
+        "context": "Researchers matched 2,141 pairs of clips by age, gender and length. They counted added, missed or replaced words against a human transcript.\n\nThe mean gives both groups equal weight. The gap is the difference in rates, Black minus White. Both use unrounded data.",
+        "interpretation": "Error rates averaged 35% for 73 Black speakers and 19% for 42 White speakers. Rates were 41% vs. 21% for men and 30% vs. 17% for women.",
+        "figure": {
+          "visual": "cross_tab",
+          "args": {
+            "rows": [
+              "Microsoft",
+              "Amazon",
+              "Google",
+              "IBM",
+              "Apple"
+            ],
+            "columns": [
+              "Black\nspeakers",
+              "White\nspeakers",
+              "Mean",
+              "Gap"
+            ],
+            "observations": [
+              [
+                27.4,
+                15.0,
+                21.2,
+                12.4
+              ],
+              [
+                31.4,
+                16.3,
+                23.8,
+                15.1
+              ],
+              [
+                31.3,
+                18.6,
+                25.0,
+                12.7
+              ],
+              [
+                38.4,
+                20.1,
+                29.3,
+                18.3
+              ],
+              [
+                44.9,
+                23.1,
+                34.0,
+                21.7
+              ]
+            ],
+            "focus": "min",
+            "focus_column": "Mean"
+          }
+        },
+        "credit": "Koenecke et al., PNAS (2020), Fig. 1 and Results"
+      }
+    },
+    {
+      "slide": "paired_evidence",
+      "args": {
+        "question": "More accurate systems usually had smaller racial gaps",
+        "first": {
+          "visual": "estimates",
+          "args": {
+            "groups": [
+              "Microsoft",
+              "Amazon",
+              "Google",
+              "IBM",
+              "Apple"
+            ],
+            "values": [
+              21.2,
+              23.8,
+              25.0,
+              29.3,
+              34.0
+            ],
+            "measure": "Mean errors per 100 words",
+            "focus": "Amazon",
+            "width": 560,
+            "height": 430,
+            "limits": [
+              0,
+              36
+            ]
+          }
+        },
+        "second": {
+          "visual": "estimates",
+          "args": {
+            "groups": [
+              "Microsoft",
+              "Amazon",
+              "Google",
+              "IBM",
+              "Apple"
+            ],
+            "values": [
+              12.4,
+              15.1,
+              12.7,
+              18.3,
+              21.7
+            ],
+            "measure": "Extra errors per 100 words for Black speakers",
+            "focus": "Amazon",
+            "width": 560,
+            "height": 430,
+            "limits": [
+              0,
+              36
+            ]
+          }
+        },
+        "first_condition": "Overall performance on interview clips",
+        "second_condition": "Black speakers minus White speakers",
+        "explanation": "Microsoft had the lowest mean error rate and the smallest gap. Amazon made fewer errors overall than Google but had a wider racial gap.",
+        "credit": "Koenecke et al., PNAS (2020), Fig. 1"
+      }
+    },
+    {
+      "slide": "finding",
+      "args": {
+        "result": "The gap persisted for identical phrases",
+        "interpretation": "Researchers matched 206 utterances by wording, gender and approximate age. Microsoft made the fewest errors overall. It tied with Google for the smallest racial gap.\n\nWord choice alone cannot explain the gaps. The authors suggest that how systems process speech sounds also matters.",
+        "qualification": "Black speakers came from the eastern US and White speakers from California, so regional differences could also play a role.",
+        "figure": {
+          "visual": "cross_tab",
+          "args": {
+            "rows": [
+              "Microsoft",
+              "Amazon",
+              "Google",
+              "IBM",
+              "Apple"
+            ],
+            "columns": [
+              "Mean errors\nper 100 words",
+              "Gap per 100 words\nBlack minus White"
+            ],
+            "observations": [
+              [
+                10.0,
+                6
+              ],
+              [
+                13.0,
+                10
+              ],
+              [
+                14.0,
+                6
+              ],
+              [
+                15.5,
+                11
+              ],
+              [
+                20.0,
+                16
+              ]
+            ],
+            "width": 650,
+            "height": 510,
+            "focus": "min",
+            "focus_column": "Gap per 100 words\nBlack minus White"
+          }
+        },
+        "credit": "Koenecke et al., PNAS (2020), Table 2"
+      }
+    }
+  ]
+}

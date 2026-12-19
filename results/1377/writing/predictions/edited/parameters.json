@@ -1,0 +1,176 @@
+{
+  "pages": [
+    {
+      "slide": "pair",
+      "args": {
+        "title": "Predicting McCain’s share among white voters",
+        "first_condition": "Colorado’s 2008 presidential vote",
+        "first": {
+          "visual": "picture",
+          "args": {
+            "file": "kim-predict.png",
+            "width": 860,
+            "height": 550,
+            "crop": [
+              0,
+              0,
+              0.87,
+              1
+            ]
+          }
+        },
+        "second_condition": "An illustrative prediction",
+        "second": {
+          "visual": "matrix",
+          "args": {
+            "rows": [
+              "Hispanic voters",
+              "Black voters",
+              "White voters • prediction",
+              "White voters • result"
+            ],
+            "columns": [
+              "Up to $75,000",
+              "Over $75,000"
+            ],
+            "values": [
+              [
+                23,
+                43
+              ],
+              [
+                2,
+                4
+              ],
+              [
+                49,
+                56
+              ],
+              [
+                48,
+                55
+              ]
+            ],
+            "missing": [
+              [
+                3,
+                0
+              ],
+              [
+                3,
+                1
+              ]
+            ],
+            "unit": "%",
+            "width": 860,
+            "height": 550
+          }
+        },
+        "first_note": "Participants clicked once per income bracket to add the missing line for white voters.",
+        "second_note": "They could drag either point to revise their guess before seeing the actual shares.",
+        "credit": "Adapted from Kim, Reinecke & Hullman (2017), supplement"
+      }
+    },
+    {
+      "slide": "exhibit",
+      "args": {
+        "title": "McCain’s vote share in each income bracket",
+        "figure": {
+          "visual": "matrix",
+          "args": {
+            "rows": [
+              "Hispanic voters",
+              "Black voters",
+              "White voters • prediction",
+              "White voters • result"
+            ],
+            "columns": [
+              "Up to $75,000",
+              "Over $75,000"
+            ],
+            "values": [
+              [
+                23,
+                43
+              ],
+              [
+                2,
+                4
+              ],
+              [
+                49,
+                56
+              ],
+              [
+                48,
+                55
+              ]
+            ],
+            "missing": [],
+            "unit": "%",
+            "width": 1500,
+            "height": 700
+          }
+        },
+        "caption": "Each guess is one percentage point high. Did people who compared predictions with results recall vote shares more accurately than people who only studied the charts?",
+        "credit": "Adapted from Kim, Reinecke & Hullman (2017), supplement"
+      }
+    },
+    {
+      "slide": "pair",
+      "args": {
+        "title": "Predicting first improved recall of vote shares",
+        "first_condition": "What participants had to remember",
+        "first": {
+          "visual": "matrix",
+          "args": {
+            "rows": [
+              "Example guess",
+              "Recall target"
+            ],
+            "columns": [
+              "Up to $75,000",
+              "Over $75,000"
+            ],
+            "values": [
+              [
+                49,
+                56
+              ],
+              [
+                48,
+                55
+              ]
+            ],
+            "unit": "%",
+            "height": 550,
+            "width": 860
+          }
+        },
+        "first_note": "After three minutes of puzzles, participants tried to recall 12 actual shares from Colorado and Connecticut.",
+        "second_condition": "Improvement over viewing alone",
+        "second": {
+          "visual": "comparison",
+          "args": {
+            "names": [
+              "Compare prediction with data",
+              "Compare and read accuracy feedback",
+              "Compare and explain the gap"
+            ],
+            "measure": "Estimated drop in absolute error (percentage points)",
+            "unit": " pp",
+            "values": [
+              2.3,
+              3.54,
+              4.08
+            ],
+            "width": 860,
+            "height": 550
+          }
+        },
+        "second_note": "All three prediction groups improved significantly. No method clearly outperformed the others.",
+        "credit": "Kim, Reinecke & Hullman (2017), Fig. 6a"
+      }
+    }
+  ]
+}

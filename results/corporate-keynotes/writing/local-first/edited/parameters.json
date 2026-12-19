@@ -1,0 +1,115 @@
+{
+  "pages": [
+    {
+      "slide": "briefing",
+      "args": {
+        "claim": "Two copies of a shared list",
+        "explanation": "A local-first app reads and writes data on each device. Both copies start with one open task. You can edit either copy offline. The app saves your changes on that device, so they’re still there when you reopen it.",
+        "figure": {
+          "visual": "topology",
+          "args": {
+            "tiers": [
+              [
+                "To-do list"
+              ],
+              [
+                "Device 1\nWater plants (open)",
+                "Device 2\nWater plants (open)"
+              ]
+            ],
+            "links": [
+              [
+                "To-do list",
+                "Device 1\nWater plants (open)"
+              ],
+              [
+                "To-do list",
+                "Device 2\nWater plants (open)"
+              ]
+            ]
+          }
+        },
+        "credit": "Kleppmann et al., Local-first software (2019)"
+      }
+    },
+    {
+      "slide": "evidence",
+      "args": {
+        "heading": "The two copies diverge offline",
+        "context": "Each device saves its own edit before it can see the other’s change. If the app overwrote either list during sync, it would lose the new task or the checkmark.",
+        "figure": {
+          "visual": "picture",
+          "args": {
+            "file": "crdt-example.png",
+            "region": [
+              0,
+              0,
+              0.6546,
+              1
+            ],
+            "points": [
+              [
+                0.614,
+                0.256
+              ],
+              [
+                0.57,
+                0.83
+              ]
+            ],
+            "labels": [
+              "Device 1 adds “Buy milk.”",
+              "Device 2 marks “Water plants” done."
+            ],
+            "wide": true
+          }
+        },
+        "credit": "Kleppmann et al., Local-first software (2019), CRDT example"
+      }
+    },
+    {
+      "slide": "evidence",
+      "args": {
+        "heading": "The copies match again after syncing",
+        "context": "When the devices reconnect, each applies the other’s edit using the merge rules of a conflict-free replicated data type (CRDT). Both show “Water plants” as done and “Buy milk” as open.",
+        "figure": {
+          "visual": "topology",
+          "args": {
+            "tiers": [
+              [
+                "Device 1",
+                "Device 2"
+              ],
+              [
+                "Adds\n“Buy milk”",
+                "Checks off\n“Water plants”"
+              ],
+              [
+                "Matching lists"
+              ]
+            ],
+            "links": [
+              [
+                "Device 1",
+                "Adds\n“Buy milk”"
+              ],
+              [
+                "Device 2",
+                "Checks off\n“Water plants”"
+              ],
+              [
+                "Adds\n“Buy milk”",
+                "Matching lists"
+              ],
+              [
+                "Checks off\n“Water plants”",
+                "Matching lists"
+              ]
+            ]
+          }
+        },
+        "credit": "Kleppmann et al., Local-first software (2019), CRDT example"
+      }
+    }
+  ]
+}

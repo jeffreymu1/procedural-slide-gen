@@ -1,0 +1,65 @@
+{
+  "pages": [
+    {
+      "slide": "exhibit",
+      "args": {
+        "title": "Where would you draw the line for white voters?",
+        "figure": {
+          "visual": "picture",
+          "args": {
+            "file": "kim-predict.png",
+            "width": 1600,
+            "height": 720
+          }
+        },
+        "caption": "The chart shows John McCain’s share of the 2008 vote in Colorado. Participants clicked once per income bracket to predict the two missing percentages.",
+        "credit": "Kim, Reinecke & Hullman (2017), supplement, p. 11"
+      }
+    },
+    {
+      "slide": "exhibit",
+      "args": {
+        "title": "The prediction stays visible when the data appear",
+        "figure": {
+          "visual": "picture",
+          "args": {
+            "file": "kim-reveal.png",
+            "width": 1600,
+            "height": 720
+          }
+        },
+        "caption": "For white voters earning over $75,000, the example prediction was 87% (gray). The actual share was 55% (orange). Does seeing the gap help people remember the data?",
+        "credit": "Kim, Reinecke & Hullman (2017), supplement, p. 17"
+      }
+    },
+    {
+      "slide": "explanation",
+      "args": {
+        "heading": "Predicting first improved recall",
+        "account": "After three minutes of paper-folding puzzles, participants tried to recall 12 vote shares from Colorado and Connecticut. Researchers measured how far each answer was from the actual share in percentage points (pp).",
+        "consequence": "All three prediction groups made significantly smaller errors than people who simply studied the charts. No prediction method clearly outperformed the others.",
+        "figure_first": false,
+        "figure": {
+          "visual": "comparison",
+          "args": {
+            "names": [
+              "Predict only",
+              "Predict and get feedback",
+              "Predict and explain the gap"
+            ],
+            "measure": "Estimated drop in absolute recall error vs. viewing alone",
+            "unit": " pp",
+            "values": [
+              2.3,
+              3.54,
+              4.08
+            ],
+            "width": 1060,
+            "height": 640
+          }
+        },
+        "credit": "Kim, Reinecke & Hullman (2017), Fig. 6a"
+      }
+    }
+  ]
+}

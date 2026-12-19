@@ -1,0 +1,97 @@
+{
+  "instruction": "Visually distinguish the physically present limb from the perceived phantom limb using transparency and overlapping representations.",
+  "fingerprint": "b8ba0aedbdf79b88421676f2182459f770bfdd7b353f9cab728a5d3f7dfd157a",
+  "pages": [
+    {
+      "page": 1,
+      "required": true,
+      "call_changed": true,
+      "bounds": [
+        62,
+        52,
+        1845,
+        1007
+      ],
+      "figure_bounds": [
+        80,
+        201,
+        1840,
+        867
+      ],
+      "issue": ""
+    },
+    {
+      "page": 2,
+      "required": true,
+      "call_changed": true,
+      "bounds": [
+        61,
+        51,
+        1794,
+        983
+      ],
+      "figure_bounds": [
+        152,
+        257,
+        1779,
+        855
+      ],
+      "issue": ""
+    },
+    {
+      "page": 3,
+      "required": true,
+      "call_changed": true,
+      "bounds": [
+        65,
+        51,
+        1881,
+        1065
+      ],
+      "figure_bounds": [
+        244,
+        254,
+        1844,
+        856
+      ],
+      "issue": ""
+    },
+    {
+      "page": 4,
+      "required": true,
+      "call_changed": true,
+      "bounds": [
+        990,
+        288,
+        1851,
+        981
+      ],
+      "figure_bounds": [
+        990,
+        288,
+        1851,
+        850
+      ],
+      "issue": ""
+    },
+    {
+      "page": 5,
+      "required": true,
+      "call_changed": true,
+      "bounds": [
+        64,
+        51,
+        1851,
+        962
+      ],
+      "figure_bounds": [
+        244,
+        119,
+        1851,
+        930
+      ],
+      "issue": ""
+    }
+  ],
+  "status": "unreviewed"
+}

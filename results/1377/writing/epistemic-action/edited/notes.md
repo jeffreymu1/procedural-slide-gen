@@ -1,0 +1,3 @@
+Slide 1 shows the initial judgment and the move to the right wall. Slide 2 holds the bar at that wall while the viewer uses a finger to trace the ten-square bottom row. Slide 3 keeps the row fixed, reveals the tap count and shows the bar back over the gap. I checked the sequence and each page at 800 pixels wide and at full size.
+
+The catalog supports static slides. The viewer supplies the movement with a fingertip, and advancing the slide reveals the answer. The slides cannot respond to taps or let a viewer drag the bar. The board states come from the supplied Figure 14. The editable row and tap count show the researchers’ proposed explanation.

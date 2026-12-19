@@ -1,0 +1,48 @@
+{
+  "fingerprint": "9c6dd841c513bbc624ac80e94c2fe36036f258d67f836fc4aaa3c6d850c266ba",
+  "original_assessment": "The original moves from a felt hand and its reported positions to brain activity, touch and vision. Its opening already uses translucency. The participant outlines are faint, and the names on the face photo need the caption to explain the finger mapping.",
+  "pages": [
+    {
+      "page": 1,
+      "satisfied": true,
+      "evidence": "The illustration now shows P3’s solid raised hand and a translucent phantom hand superimposed on her shirt. The two pointers identify which is which.",
+      "original_clear": true,
+      "edited_clear": true,
+      "clarity": "The original explains the pale blue extension. The edit identifies the participant and links the overlay near her waist to her report after amputation."
+    },
+    {
+      "page": 2,
+      "satisfied": true,
+      "evidence": "A large close-up shows the rounded end of the physical arm overlapping the base of a translucent blue hand. It gives viewers a way to interpret the faint hand shapes in the three reports.",
+      "original_clear": true,
+      "edited_clear": true,
+      "clarity": "The original labels the locations directly, though one line crosses P1. In the edit the portraits are smaller and P1’s hand is faint, but the caption names all three locations and separates the six-month reports from the illustration."
+    },
+    {
+      "page": 3,
+      "satisfied": true,
+      "evidence": "A close-up now shows the phantom hand over P2’s chest, with a dotted outline leading back to the remaining arm. This identifies the movement represented in the postoperative scans.",
+      "original_clear": true,
+      "edited_clear": true,
+      "clarity": "The original has larger scans. The edit makes follow-up dates hard to read, but the captions explain the two movement conditions and the recurring red and blue areas are visible across each row."
+    },
+    {
+      "page": 4,
+      "satisfied": true,
+      "evidence": "The isolated diagram of fingers becomes a pale blue hand extending from behind the solid end of the arm. The viewer can see where the participant felt the second touch.",
+      "original_clear": true,
+      "edited_clear": true,
+      "clarity": "Both versions describe the face-touch test. The edit loses the finger highlights, but the labeled sites and the cheek-to-phantom-thumb example keep the correspondence clear."
+    },
+    {
+      "page": 5,
+      "satisfied": true,
+      "evidence": "The new panel for felt movement shows the opaque arm overlapping a translucent hand. The photograph separately identifies the intact hand and the mirror image.",
+      "original_clear": true,
+      "edited_clear": true,
+      "clarity": "The original explains the mirror placement and result. The edit preserves both, with separate headings for what people saw and what six of ten felt."
+    }
+  ],
+  "sequence_satisfied": true,
+  "rationale": "The solid arm or intact hand provides a visible reference for the translucent phantom throughout. The edit preserves the three reported locations, the cautious interpretation of the scans and the distinction between a mirror reflection and a felt movement."
+}

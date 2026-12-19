@@ -1,0 +1,91 @@
+{
+  "pages": [
+    {
+      "slide": "explanation",
+      "args": {
+        "figure": {
+          "visual": "picture",
+          "args": {
+            "file": "alignment.png",
+            "width": 690,
+            "height": 900
+          }
+        },
+        "heading": "A long drop in Tetris",
+        "account": "You can slide the falling bar left or right. The drop key sends it straight down. To clear the bottom row, you need to fill its only gap.",
+        "consequence": "From this height, it’s hard to judge the alignment. Would you drop the bar now?",
+        "credit": "Kirsh & Maglio (1994), Fig. 14"
+      }
+    },
+    {
+      "slide": "exhibit",
+      "args": {
+        "title": "Why move away from the gap?",
+        "figure": {
+          "visual": "picture",
+          "args": {
+            "file": "wall-check.png",
+            "width": 1730,
+            "height": 705
+          }
+        },
+        "caption": "The bar already lines up with the gap in column 7. Kirsh and Maglio saw players make this round trip. They proposed that it helped players check the alignment.",
+        "credit": "Kirsh & Maglio (1994), Fig. 14"
+      }
+    },
+    {
+      "slide": "experiment",
+      "args": {
+        "instruction": "Epistemic action",
+        "conditions": "An epistemic action is a physical move whose main purpose is to make thinking easier or more reliable.",
+        "stimulus": {
+          "visual": "trace",
+          "args": {
+            "stages": [
+              "Start",
+              "Right wall",
+              "Tap left",
+              "Tap left",
+              "Tap left"
+            ],
+            "variables": [
+              "Column from left",
+              "Left taps from wall"
+            ],
+            "states": [
+              [
+                "7",
+                "10",
+                "9",
+                "8",
+                "7"
+              ],
+              [
+                "—",
+                "0",
+                "1",
+                "2",
+                "3"
+              ]
+            ],
+            "highlight_changes": false,
+            "focus": [
+              [
+                0,
+                0
+              ],
+              [
+                0,
+                4
+              ]
+            ],
+            "width": 1740,
+            "height": 430
+          }
+        },
+        "outcome": "The trip to the wall can turn a difficult visual judgment into a count of three taps. Dropping the bar serves a pragmatic purpose by filling the gap.",
+        "credit": "Kirsh & Maglio (1994), pp. 513–514"
+      }
+    }
+  ]
+}
